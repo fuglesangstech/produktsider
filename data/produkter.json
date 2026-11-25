@@ -1,5 +1,5 @@
 {
- "hentet": "2026-11-20",
+ "hentet": "2026-11-25",
  "produkter": [
   {
    "id": "601",
@@ -789,7 +789,7 @@
    "kat": "Industrioljer",
    "code": "660",
    "navn": "660(E) Silicone Lubricant",
-   "tagline": "Clear silicone fluid for plastic, rubber and metal parts",
+   "tagline": "Clear silicone fluid for plastic, rubber and metal parts – NSF H1",
    "short": "Klar silikonvæske som gir kontinuerlig filmsmøring av deler og glideflater i plast, gummi og metall.",
    "img": "https://datablad.fuglesangstech.no/chesterton/bilder/660.webp",
    "href": "",
@@ -813,7 +813,8 @@
    ],
    "packs": [],
    "eg": [
-    "Norsk sikkerhetsdatablad"
+    "Norsk sikkerhetsdatablad",
+    "Matvaregodkjent (NSF H1)"
    ],
    "sds": [
     [
@@ -858,6 +859,13 @@
     {
      "navn": "EMEA Lubricant and MRO Product Catalog",
      "url": "https://chesterton.com/Files/Product%20assets/Lubricants/EN36557_IL-MRO_Catalog_EMEA.pdf",
+     "gruppe": "Brosjyrer og kataloger",
+     "generell": true,
+     "sprak": "EN"
+    },
+    {
+     "navn": "High Performance Chemicals for the Food, Beverage, and Pharmaceutical Industries",
+     "url": "https://chesterton.com/Files/Product%20assets/Lubricants/EN22425_FoodBevBro.pdf",
      "gruppe": "Brosjyrer og kataloger",
      "generell": true,
      "sprak": "EN"
@@ -1251,7 +1259,7 @@
    "kat": "Industrioljer",
    "code": "662FG",
    "navn": "662FG(E) Barrier Fluid 22",
-   "tagline": "ISO VG 22 lubricant for dual mechanical seals",
+   "tagline": "ISO VG 22 lubricant for dual mechanical seals – NSF H1",
    "short": "Høytytende sperrevæske i ISO VG 22, laget spesielt for doble mekaniske tetninger.",
    "img": "https://datablad.fuglesangstech.no/chesterton/bilder/662fg.webp",
    "href": "",
@@ -1274,7 +1282,8 @@
     "208 L"
    ],
    "eg": [
-    "Norsk sikkerhetsdatablad"
+    "Norsk sikkerhetsdatablad",
+    "Matvaregodkjent (NSF H1)"
    ],
    "sds": [
     [
@@ -1329,6 +1338,13 @@
     {
      "navn": "EMEA Lubricant and MRO Product Catalog",
      "url": "https://chesterton.com/Files/Product%20assets/Lubricants/EN36557_IL-MRO_Catalog_EMEA.pdf",
+     "gruppe": "Brosjyrer og kataloger",
+     "generell": true,
+     "sprak": "EN"
+    },
+    {
+     "navn": "High Performance Chemicals for the Food, Beverage, and Pharmaceutical Industries",
+     "url": "https://chesterton.com/Files/Product%20assets/Lubricants/EN22425_FoodBevBro.pdf",
      "gruppe": "Brosjyrer og kataloger",
      "generell": true,
      "sprak": "EN"
@@ -1683,7 +1699,7 @@
    "kat": "Industrifett",
    "code": "629",
    "navn": "629 High Temperature White Grease",
-   "tagline": "Water resistant, NSF registered; dropping point over 260 °C",
+   "tagline": "Water resistant, NSF H1 registered; dropping point over 260 °C",
    "short": "Vannbestandig hvitt høytemperaturfett som ikke vaskes ut, selv ved kraftig vannspyling.",
    "img": "https://datablad.fuglesangstech.no/chesterton/bilder/629.webp",
    "href": "",
@@ -1708,6 +1724,7 @@
    ],
    "eg": [
     "Norsk sikkerhetsdatablad",
+    "Matvaregodkjent (NSF H1)",
     "Høytemperatur"
    ],
    "sds": [
@@ -1762,6 +1779,13 @@
     {
      "navn": "EMEA Lubricant and MRO Product Catalog",
      "url": "https://chesterton.com/Files/Product%20assets/Lubricants/EN36557_IL-MRO_Catalog_EMEA.pdf",
+     "gruppe": "Brosjyrer og kataloger",
+     "generell": true,
+     "sprak": "EN"
+    },
+    {
+     "navn": "High Performance Chemicals for the Food, Beverage, and Pharmaceutical Industries",
+     "url": "https://chesterton.com/Files/Product%20assets/Lubricants/EN22425_FoodBevBro.pdf",
      "gruppe": "Brosjyrer og kataloger",
      "generell": true,
      "sprak": "EN"
@@ -4280,10 +4304,7 @@
     ]
    ],
    "packs": [
-    "6,4 mm bred",
-    "12,7 mm bred",
-    "19,1 mm bred",
-    "25,4 mm bred"
+    "Tape på rull"
    ],
    "eg": [
     "Norsk sikkerhetsdatablad"
@@ -4315,10 +4336,44 @@
     ]
    ],
    "manual": [],
+   "gradeLabel": "Bredde",
    "bilder": [
     "https://datablad.fuglesangstech.no/chesterton/produktbilder/GoldEnd_Tape_800_2026_1.webp"
    ],
-   "varianter": [],
+   "varianter": [
+    {
+     "no": "800",
+     "grade": "6.4 mm (1/4\")",
+     "desc": "",
+     "packs": [
+      "Tape på rull"
+     ]
+    },
+    {
+     "no": "800",
+     "grade": "12.7 mm (1/2\")",
+     "desc": "",
+     "packs": [
+      "Tape på rull"
+     ]
+    },
+    {
+     "no": "800",
+     "grade": "19.1 mm (3/4\")",
+     "desc": "",
+     "packs": [
+      "Tape på rull"
+     ]
+    },
+    {
+     "no": "800",
+     "grade": "25.4 mm (1\")",
+     "desc": "",
+     "packs": [
+      "Tape på rull"
+     ]
+    }
+   ],
    "kontakt": {
     "navn": "Trygve K. Oen",
     "tittel": "Driftsleder",
@@ -9503,8 +9558,7 @@
     "5 L sett (dekker 1,67 m²)"
    ],
    "eg": [
-    "Norsk sikkerhetsdatablad",
-    "Matvaregodkjent (NSF H1)"
+    "Norsk sikkerhetsdatablad"
    ],
    "sds": [
     [
@@ -9570,13 +9624,6 @@
     {
      "navn": "ARC Industrial Coatings Product Catalog",
      "url": "https://chesterton.com/Files/Product%20assets/ARC/EN22689_601345_ARC_CAT_2022.pdf",
-     "gruppe": "Brosjyrer og kataloger",
-     "generell": true,
-     "sprak": "EN"
-    },
-    {
-     "navn": "High Performance Chemicals for the Food, Beverage, and Pharmaceutical Industries",
-     "url": "https://chesterton.com/Files/Product%20assets/Lubricants/EN22425_FoodBevBro.pdf",
      "gruppe": "Brosjyrer og kataloger",
      "generell": true,
      "sprak": "EN"
@@ -36654,7 +36701,6 @@
    "packs": [],
    "eg": [
     "Norsk sikkerhetsdatablad",
-    "Matvaregodkjent (NSF H1)",
     "NSF 3H"
    ],
    "sds": [
@@ -36704,20 +36750,6 @@
    },
    "ressurser": [
     {
-     "navn": "Smøremidler for bakerier",
-     "url": "https://vickers-oil.com/wp-content/uploads/2024/10/Bakery_brochure_4pp_v14-lr-1.pdf",
-     "gruppe": "Brosjyrer og kataloger",
-     "generell": true,
-     "sprak": "EN"
-    },
-    {
-     "navn": "Vickerlube FG – katalog for næringsmiddelindustrien",
-     "url": "https://vickers-oil.com/wp-content/uploads/2021/03/Food-Grade-catalogue-v17.pdf",
-     "gruppe": "Brosjyrer og kataloger",
-     "generell": true,
-     "sprak": "EN"
-    },
-    {
      "navn": "Vickers fett",
      "url": "https://vickers-oil.com/wp-content/uploads/2025/01/A4_Grease_v12_web.pdf",
      "gruppe": "Brosjyrer og kataloger",
@@ -36736,20 +36768,6 @@
      "url": "https://vickers-oil.com/wp-content/uploads/2021/05/VICKERLUBE-FG-Range-Allergen-Statement-1.pdf",
      "gruppe": "Sertifikater og erklæringer",
      "generell": false,
-     "sprak": "EN"
-    },
-    {
-     "navn": "Vickers Oils Halal-sertifikat",
-     "url": "https://vickers-oil.com/wp-content/uploads/2021/03/21971-1_Vickers_Oils_HCE_NON_GSO_Halal_Certificate.pdf",
-     "gruppe": "Sertifikater og erklæringer",
-     "generell": true,
-     "sprak": "EN"
-    },
-    {
-     "navn": "Vickers Oils Kosher-sertifikat",
-     "url": "https://vickers-oil.com/wp-content/uploads/2021/03/Kosher-Cert-26-27.pdf",
-     "gruppe": "Sertifikater og erklæringer",
-     "generell": true,
      "sprak": "EN"
     }
    ]
@@ -47972,7 +47990,7 @@
    "navn": "Håndholdt Mikroskop",
    "tagline": "Håndholdt digitalt mikroskop med 50–1000× forstørrelse, Full HD-kamera og 8 LED-lys. Bildet vises direkte på mobil, nettbrett eller PC.",
    "short": "Håndholdt digitalt mikroskop med 50–1000× forstørrelse, Full HD-kamera og 8 LED-lys. Bildet vises direkte på mobil, nettbrett eller PC.",
-   "img": "https://fuglesangstech.github.io/fuglesangstech-datablad/ft/bilder/mikroskop-skra.webp",
+   "img": "https://datablad.fuglesangstech.no/ft/bilder/mikroskop-skra.webp",
    "href": "",
    "paras": [
     "Håndholdt digitalt mikroskop for raske inspeksjoner på verksted og i felt. Mikroskopet lager sitt eget WiFi-nettverk, så bildet vises direkte i en app på mobil eller nettbrett. Med USB-kabel kan det også kobles til PC.",
@@ -48047,12 +48065,12 @@
    "noLabel": "Modell",
    "aliases": [],
    "bilder": [
-    "https://fuglesangstech.github.io/fuglesangstech-datablad/ft/bilder/mikroskop-skra.webp",
-    "https://fuglesangstech.github.io/fuglesangstech-datablad/ft/bilder/mikroskop-side.webp",
-    "https://fuglesangstech.github.io/fuglesangstech-datablad/ft/bilder/mikroskop-deler.webp",
-    "https://fuglesangstech.github.io/fuglesangstech-datablad/ft/bilder/mikroskop-maal.webp",
-    "https://fuglesangstech.github.io/fuglesangstech-datablad/ft/bilder/mikroskop-forfra.webp",
-    "https://fuglesangstech.github.io/fuglesangstech-datablad/ft/bilder/mikroskop-staende.webp"
+    "https://datablad.fuglesangstech.no/ft/bilder/mikroskop-skra.webp",
+    "https://datablad.fuglesangstech.no/ft/bilder/mikroskop-side.webp",
+    "https://datablad.fuglesangstech.no/ft/bilder/mikroskop-deler.webp",
+    "https://datablad.fuglesangstech.no/ft/bilder/mikroskop-maal.webp",
+    "https://datablad.fuglesangstech.no/ft/bilder/mikroskop-forfra.webp",
+    "https://datablad.fuglesangstech.no/ft/bilder/mikroskop-staende.webp"
    ],
    "varianter": [],
    "kontakt": {
