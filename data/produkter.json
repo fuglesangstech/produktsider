@@ -1,5 +1,5 @@
 {
- "hentet": "2026-11-25",
+ "hentet": "2026-11-27",
  "produkter": [
   {
    "id": "601",
@@ -18003,6 +18003,145 @@
     {
      "no": "1232",
      "grade": "NLGI 2",
+     "desc": "",
+     "packs": [
+      "Patron",
+      "10 patroner",
+      "Kartong 40 patroner",
+      "Spann",
+      "Kvartfat",
+      "Fat"
+     ]
+    }
+   ],
+   "kontakt": {
+    "navn": "Yngvar Holm",
+    "tittel": "Smøremiddelekspert",
+    "tlf": "+47 481 70 579",
+    "epost": "yho@fuglesangstech.no",
+    "bilde": "8394f198-7896-45bc-ae07-5d637f5d2b87/IMG_3830.JPG",
+    "omr": "Smøremidler"
+   },
+   "ressurser": [
+    {
+     "navn": "Techni-Tip: Grease Compatibility",
+     "url": "https://lelubricants.com/wp-content/uploads/pdf/techtips/120%20Grease%20Compatibility.pdf",
+     "gruppe": "Teknisk fagstoff",
+     "generell": true,
+     "sprak": "EN"
+    },
+    {
+     "navn": "Techni-Tip: Lubrication of Electric Motors",
+     "url": "https://lelubricants.com/wp-content/uploads/pdf/techtips/114%20Electric%20Motors.pdf",
+     "gruppe": "Teknisk fagstoff",
+     "generell": true,
+     "sprak": "EN"
+    },
+    {
+     "navn": "Techni-Tip: Lubrication of Electric Motors & LE Solutions",
+     "url": "https://lelubricants.com/wp-content/uploads/pdf/techtips/114a%20Electric%20Motors%20and%20LE.pdf",
+     "gruppe": "Teknisk fagstoff",
+     "generell": true,
+     "sprak": "EN"
+    }
+   ]
+  },
+  {
+   "id": "le-1233",
+   "sup": "le",
+   "supNavn": "Lubrication Engineers",
+   "grp": "Smøremidler",
+   "kat": "Industrifett",
+   "code": "1233, 1235",
+   "navn": "Almatek® General Purpose Lubricant (1233, 1235)",
+   "tagline": "",
+   "short": "Allsidig og klebrig litiumfett som tåler støtbelastning, utbanking og utvasking med vann i glide- og rullelagre, wire og andre fettsmurte punkter.",
+   "img": "https://datablad.fuglesangstech.no/le/bilder/almatek-1233-1235-spann.webp",
+   "href": "https://lubricationengineers.co.za/lubricants/industrial-greases/almatek-general-purpose-lubricant-1233-1235/",
+   "paras": [
+    "Allsidig og klebrig litiumfett som tåler støtbelastning, utbanking og utvasking med vann i glide- og rullelagre, wire og andre fettsmurte punkter. Det fester seg til metallflatene og vaskes eller bankes ikke ut av tapper, foringer og lagre, også i fuktige og krevende miljøer.",
+    "Inneholder LE sine egne tilsetninger Almasol®, som danner et tynt, slitasjereduserende lag på metallet, og Quinplex®, som gir god vannbestandighet, klebrighet og mekanisk stabilitet og beskytter mot korrosjon.",
+    "Finnes i to konsistenser: 1233 (NLGI 2, sommerkvalitet) og 1235 (NLGI 1, vinterkvalitet). 1233 kan brukes i hurtiggående rullelagre opp til 3 000 o/min og 1235 opp til 6 000 o/min. 1235 kan påføres wire med Viper Mk II wiresmøreapparat."
+   ],
+   "spec": [
+    [
+     "Bruksområder",
+     "Tapper og foringer, glide- og rullelagre og wire, også i marine miljøer"
+    ],
+    [
+     "Fortykker",
+     "Litium 12-hydroksy, rød"
+    ],
+    [
+     "Dryppunkt",
+     "177 °C"
+    ],
+    [
+     "Baseolje",
+     "144 cSt ved 40 °C (2 200 cSt med Quinplex), 11,7 cSt ved 100 °C"
+    ],
+    [
+     "Konsistens",
+     "NLGI 2 (1233) og NLGI 1 (1235)"
+    ]
+   ],
+   "packs": [
+    "Patron",
+    "10 patroner",
+    "Kartong 40 patroner",
+    "Spann",
+    "Kvartfat",
+    "Fat"
+   ],
+   "eg": [
+    "Norsk sikkerhetsdatablad"
+   ],
+   "sds": [
+    [
+     "SDS 1233",
+     "NO",
+     "https://datablad.fuglesangstech.no/le/datablad/sds/LE-1233-NO-EGHS.pdf"
+    ],
+    [
+     "SDS 1235",
+     "NO",
+     "https://datablad.fuglesangstech.no/le/datablad/sds/LE-1235-NO-EGHS.pdf"
+    ]
+   ],
+   "pds": [
+    [
+     "PDS",
+     "EN",
+     "https://datablad.fuglesangstech.no/le/datablad/pds/egne/Almatek%201233-1235%20Product%20Info.pdf"
+    ]
+   ],
+   "cert": [],
+   "manual": [],
+   "gradeLabel": "NLGI-klasse",
+   "descLabel": "Merknad",
+   "aliases": [],
+   "bilder": [
+    "https://datablad.fuglesangstech.no/le/bilder/almatek-1233-1235-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/1233-tube.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/almatek-1233-1235-fat.webp"
+   ],
+   "varianter": [
+    {
+     "no": "1233",
+     "grade": "NLGI 2",
+     "desc": "",
+     "packs": [
+      "Patron",
+      "10 patroner",
+      "Kartong 40 patroner",
+      "Spann",
+      "Kvartfat",
+      "Fat"
+     ]
+    },
+    {
+     "no": "1235",
+     "grade": "NLGI 1",
      "desc": "",
      "packs": [
       "Patron",
