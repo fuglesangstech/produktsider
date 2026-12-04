@@ -92,7 +92,7 @@ ${PROD ? '' : '<div class="fv">Forhåndsvisning – ikke synlig i Google ennå</
   <nav class="hd-nav" aria-label="Hovedmeny">
     <a href="${WWW}/produkter">Produkter</a><a href="${WWW}/tjenester">Tjenester</a><a href="${WWW}/leverandorer">Leverandører</a><a href="${WWW}/artikler">Artikler</a>
     <div class="hd-folder"><button type="button" aria-expanded="false" aria-controls="hd-om">Om oss<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 13.5l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
-      <div class="hd-dd" id="hd-om"><a href="${WWW}/om-oss">Om oss</a><a href="${WWW}/vre-ansatte">Ansatte</a><a href="${WWW}/kontakt-oss">Kontakt</a></div></div>
+      <div class="hd-dd" id="hd-om"><a href="${WWW}/om-oss">Om oss</a><a href="${WWW}/ansatte">Ansatte</a><a href="${WWW}/kontakt-oss">Kontakt</a></div></div>
   </nav>
   <div class="hd-right"><a href="/search" class="fts-btn" aria-label="Søk i produkter og sider">${SOK_IKON}<span class="fts-t">Søk</span><span class="fts-k" aria-hidden="true" title="Trykk / for å søke">/</span></a></div>
   <div class="hd-mob"><a href="/search" class="fts-btn fts-mob" aria-label="Søk i produkter og sider">${SOK_IKON}</a>
@@ -100,7 +100,7 @@ ${PROD ? '' : '<div class="fv">Forhåndsvisning – ikke synlig i Google ennå</
 </header>
 <div class="hd-meny" id="hd-meny" hidden>
   <nav class="m1"><a href="${WWW}/produkter">Produkter</a><a href="${WWW}/tjenester">Tjenester</a><a href="${WWW}/leverandorer">Leverandører</a><a href="${WWW}/artikler">Artikler</a><button type="button" class="m-om">Om oss<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M8 4l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button></nav>
-  <nav class="m2" hidden><button type="button" class="m-tilbake"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M14 4l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Tilbake</button><a href="${WWW}/om-oss">Om oss</a><a href="${WWW}/vre-ansatte">Ansatte</a><a href="${WWW}/kontakt-oss">Kontakt</a></nav>
+  <nav class="m2" hidden><button type="button" class="m-tilbake"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M14 4l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Tilbake</button><a href="${WWW}/om-oss">Om oss</a><a href="${WWW}/ansatte">Ansatte</a><a href="${WWW}/kontakt-oss">Kontakt</a></nav>
 </div>
 <main class="wrap">
 ${o.innhold}
