@@ -106,13 +106,13 @@ ${PROD ? '' : '<div class="fv">Forhåndsvisning – ikke synlig i Google ennå</
 ${o.innhold}
 </main>
 <footer class="ft">
-  <div class="ft-c1"><h4>Fuglesangs Tech AS</h4><p>Organisasjonsnr. 985 081 220<br>Caspar Storms vei 21, 0664 Oslo<br>Tlf: <a href="tel:22542000">22 54 20 00</a> (man-fre 08:00-16:00)<br>Etter 16:00: <a href="tel:91542002">915 42 002</a></p></div>
+  <div class="ft-c1"><p class="nm"><strong>Fuglesangs Tech AS</strong></p><p>Organisasjonsnr. 985 081 220<br>Caspar Storms vei 21, 0664 Oslo<br>Tlf: <a href="tel:22542000">22 54 20 00</a> (man-fre 08:00-16:00)<br>Etter 16:00: <a href="tel:91542002">915 42 002</a></p></div>
   <div class="ft-c2"><p>Fuglesangs Tech er en del av Fuglesangs-gruppen:</p><p class="grp"><a href="https://www.fuglesangs.no/nb/">Fuglesangs AS</a><br><a href="https://www.fsubsea.com/">FSubsea AS</a><br><a href="https://www.flocean.green/">Flocean AS</a></p></div>
   <div class="ft-c3"><div class="soc">
     <a href="https://www.linkedin.com/company/fuglesangs-tech/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92zM20.44 13.3c0-3.1-1.66-4.55-3.87-4.55-1.78 0-2.58.98-3.03 1.67V8.5h-3.38c.05.95 0 11.5 0 11.5h3.38v-6.42c0-.34.02-.69.13-.93.27-.69.89-1.4 1.94-1.4 1.37 0 1.92 1.05 1.92 2.58V20h3.38l-.47-6.7z" fill="currentColor"/></svg></a>
     <a href="https://www.instagram.com/fuglesangs_tech/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
     <a href="https://www.facebook.com/profile.php?id=61581818741869" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.4 21v-7.6h2.6l.4-3h-3V8.5c0-.86.24-1.45 1.48-1.45h1.58V4.37a21 21 0 0 0-2.3-.12c-2.28 0-3.84 1.39-3.84 3.95v2.2H7.73v3h2.59V21h3.08z" fill="currentColor"/></svg></a>
-  </div><p class="pv"><a href="${WWW}/personvern">Personvern</a></p></div>
+  </div><p class="sn">Snarveier:</p><p class="snl"><a href="${WWW}/produkter">Produkter</a><br><a href="${WWW}/datablad">Datablad og SDS</a><br><a href="${WWW}/ressurser">Ressurser</a><br><a href="${WWW}/tilbud">Be om tilbud</a><br><a href="${WWW}/personvern">Personvern</a></p></div>
 </footer>
 <button type="button" class="ftx-totop" aria-label="Til toppen av siden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>window.FT_SOK = { www: '${WWW}', data: '${o.rel}assets/sok.json', produkt: '${o.rel}{id}/' };</script>
