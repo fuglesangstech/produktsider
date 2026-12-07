@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-04",
+ "hentet": "2026-12-07",
  "produkter": [
   {
    "id": "601",
@@ -34040,7 +34040,9 @@
    "gradeLabel": "",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/utb/bilder/petrol-treatment.webp"
+    "https://datablad.fuglesangstech.no/utb/bilder/petrol-treatment.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/additiv-petrol-diesel.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/utb-additiv-serie.webp"
    ],
    "varianter": [
     {
@@ -34184,7 +34186,9 @@
    "gradeLabel": "",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/utb/bilder/oil-flush.webp"
+    "https://datablad.fuglesangstech.no/utb/bilder/oil-flush.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/additiv-oil-flush.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/utb-additiv-serie.webp"
    ],
    "varianter": [
     {
@@ -34256,7 +34260,9 @@
    "gradeLabel": "",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/utb/bilder/diesel-treatment.webp"
+    "https://datablad.fuglesangstech.no/utb/bilder/diesel-treatment.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/additiv-petrol-diesel.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/utb-additiv-serie.webp"
    ],
    "varianter": [
     {
@@ -34328,7 +34334,9 @@
    "gradeLabel": "",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/utb/bilder/dpf-cleaner.webp"
+    "https://datablad.fuglesangstech.no/utb/bilder/dpf-cleaner.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/additiv-dpf-cleaner.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/utb-additiv-serie.webp"
    ],
    "varianter": [
     {
@@ -34473,7 +34481,9 @@
    "gradeLabel": "",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/utb/bilder/engine-protector.webp"
+    "https://datablad.fuglesangstech.no/utb/bilder/engine-protector.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/additiv-engine-protector.webp",
+    "https://datablad.fuglesangstech.no/utb/bilder/utb-additiv-serie.webp"
    ],
    "varianter": [
     {
