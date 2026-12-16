@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-09",
+ "hentet": "2026-12-16",
  "produkter": [
   {
    "id": "601",
@@ -4827,7 +4827,7 @@
    "navn": "995(E) Formslippmiddel",
    "tagline": "Slippmiddel helt uten klorerte løsemidler",
    "short": "Svært effektivt slippmiddel helt uten klorerte løsemidler.",
-   "img": "",
+   "img": "https://datablad.fuglesangstech.no/chesterton/bilder/995.webp",
    "href": "",
    "paras": [
     "Svært effektivt slippmiddel helt uten klorerte løsemidler. Gir maksimal smøring uten klebing, flekker eller merker.",
@@ -4870,7 +4870,9 @@
    ],
    "cert": [],
    "manual": [],
-   "bilder": [],
+   "bilder": [
+    "https://datablad.fuglesangstech.no/chesterton/bilder/995.webp"
+   ],
    "varianter": [],
    "kontakt": {
     "navn": "Trygve K. Oen",
@@ -5072,7 +5074,7 @@
    "navn": "380 Maskinkjølevæske",
    "tagline": "Syntetisk væske for metallbearbeiding – smøring og kjøling",
    "short": "Effektiv og lettstelt syntetisk kjølevæske for metallbearbeiding, med svært god smøring og kjøling.",
-   "img": "",
+   "img": "https://datablad.fuglesangstech.no/chesterton/bilder/380.webp",
    "href": "",
    "paras": [
     "Effektiv og lettstelt syntetisk kjølevæske for metallbearbeiding, med svært god smøring og kjøling.",
@@ -5113,7 +5115,9 @@
    ],
    "cert": [],
    "manual": [],
-   "bilder": [],
+   "bilder": [
+    "https://datablad.fuglesangstech.no/chesterton/bilder/380.webp"
+   ],
    "varianter": [],
    "kontakt": {
     "navn": "Trygve K. Oen",
@@ -12817,7 +12821,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp"
    ],
    "varianter": [
     {
@@ -13106,6 +13111,8 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/duolec-industrial-gear-oil-1600-series.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1605-quart.webp"
    ],
    "varianter": [
@@ -13352,7 +13359,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp"
    ],
    "varianter": [
     {
@@ -13480,7 +13488,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp"
    ],
    "varianter": [
     {
@@ -13611,7 +13620,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp"
    ],
    "varianter": [
     {
@@ -13767,7 +13777,9 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/703-quart-th.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/703-quart-th.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-emballasje-familie-703.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp"
    ],
    "varianter": [
     {
@@ -13897,7 +13909,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp"
    ],
    "varianter": [
     {
@@ -14020,7 +14033,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp"
    ],
    "varianter": [
     {
@@ -14115,7 +14129,9 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-kvartfat.webp"
    ],
    "varianter": [
     {
@@ -14212,7 +14228,9 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-kvartfat.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp"
    ],
    "varianter": [
     {
@@ -14319,6 +14337,9 @@
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
     "https://datablad.fuglesangstech.no/le/bilder/5180-tube.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/pyroshield-syn-open-gear-grease-5100-5180-5182.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/30lb-5lb-bags.webp",
     "https://datablad.fuglesangstech.no/le/bilder/5182-tube.webp"
    ],
@@ -14430,7 +14451,8 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/5100-can.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/5100-can.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/5100-can.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-12-cans-ice-9273-reduced.webp"
    ],
    "varianter": [
     {
@@ -14527,7 +14549,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp"
    ],
    "varianter": [
     {
@@ -14703,7 +14726,7 @@
    "navn": "Equipower™ Ultra HD Hydraulic Oil",
    "tagline": "",
    "short": "Langvarig, ikke-skummende hydraulikkolje for tunge mobile systemer, med god beskyttelse mot vann, rust, korrosjon og oksidasjon.",
-   "img": "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+   "img": "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp",
    "href": "https://lelubricants.com/product/equipower-ultra-hd-hydraulic-oil-6910-6910-dr/",
    "paras": [
     "Langvarig, ikke-skummende hydraulikkolje for tunge mobile systemer, med god beskyttelse mot vann, rust, korrosjon og oksidasjon. Inneholder Monolec®."
@@ -14740,7 +14763,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp"
    ],
    "varianter": [
     {
@@ -15173,7 +15197,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/7500-th.webp"
    ],
    "varianter": [
     {
@@ -16087,7 +16112,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp"
    ],
    "varianter": [
     {
@@ -16178,6 +16204,10 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/monolec-industrial-lubricant-4700-4702.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/4701-tube.webp",
     "https://datablad.fuglesangstech.no/le/bilder/4702-tube.webp"
    ],
@@ -17223,6 +17253,9 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/almagard-vari-purpose-lubricant-3750-3752.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/3751-tube.webp",
     "https://datablad.fuglesangstech.no/le/bilder/3752-tube.webp"
    ],
@@ -17363,6 +17396,10 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/1489-tube-1-scaled.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/almamoly-hd-grease-1488-1487.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1488-tube.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1489-tube-1-scaled.webp"
    ],
@@ -17495,6 +17532,9 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/almaplex-industrial-lubricant-1274-1275.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1275-tube.webp"
    ],
    "varianter": [
@@ -17627,6 +17667,9 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/almaplex-ultra-syn-lubricant-1295-1297-1298-1299.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1298-th.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1299-tube.webp"
    ],
@@ -17774,7 +17817,10 @@
     "https://datablad.fuglesangstech.no/le/bilder/1250-tube.webp",
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-open-ice-09301-reduced.webp",
     "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/1250-tube.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/1250-tube.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/almasol-high-temperature-lubricant-1250-1251.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp"
    ],
    "varianter": [
     {
@@ -17891,7 +17937,10 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/9901-tube.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/9901-tube.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/almasol-syntemp-lubricant-9901.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp"
    ],
    "varianter": [
     {
@@ -17997,7 +18046,10 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/1232-tube.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/1232-tube.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/almatek-general-purpose-lubricant-1232.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp"
    ],
    "varianter": [
     {
@@ -18123,7 +18175,10 @@
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/almatek-1233-1235-spann.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1233-tube.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/almatek-1233-1235-fat.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/almatek-1233-1235-fat.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp"
    ],
    "varianter": [
     {
@@ -18252,6 +18307,9 @@
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1498-tube.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/monocal-gp-grease-1498-1499.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/1499-tube.webp"
    ],
    "varianter": [
@@ -18367,7 +18425,10 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/1282.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/1282.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/monolec-extend-em-grease-1282.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp"
    ],
    "varianter": [
     {
@@ -18477,7 +18538,10 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/4622-tube.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/4622-tube.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/monolec-multiplex-lubricant-4622.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp"
    ],
    "varianter": [
     {
@@ -18580,7 +18644,9 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-fett.webp"
    ],
    "varianter": [
     {
@@ -18740,7 +18806,7 @@
    "navn": "Almasol® High Temperature Chain Lubricant",
    "tagline": "",
    "short": "Høytemperatur kjedesmøring med Almasol® og andre faste smøremidler i en syntetisk bærer.",
-   "img": "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+   "img": "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
    "href": "https://lelubricants.com/product/almasol-high-temperature-chain-lubricant-2799-2799-pl/",
    "paras": [
     "Høytemperatur kjedesmøring med Almasol® og andre faste smøremidler i en syntetisk bærer. Kan påføres varme kjeder uten å stoppe produksjonen."
@@ -18783,7 +18849,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp"
    ],
    "varianter": [
     {
@@ -18823,7 +18890,7 @@
    "navn": "Almasol® Oven Chain Lubricant",
    "tagline": "",
    "short": "Miljøvennlig syntetisk kjedesmøring som gir jevn og langvarig drift av ovnskjeder, også ved ekstrem varme og fukt.",
-   "img": "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+   "img": "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
    "href": "https://lelubricants.com/product/almasol-oven-chain-lubricant-2710-2710-pl/",
    "paras": [
     "Miljøvennlig syntetisk kjedesmøring som gir jevn og langvarig drift av ovnskjeder, også ved ekstrem varme og fukt."
@@ -18865,7 +18932,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp"
    ],
    "varianter": [
     {
@@ -18905,7 +18973,7 @@
    "navn": "Almasol® Smokeless Chain Lubricant",
    "tagline": "",
    "short": "Røykfri høytemperatur kjedesmøring med Almasol® og andre faste smøremidler i en syntetisk bærer.",
-   "img": "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+   "img": "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
    "href": "https://lelubricants.com/product/almasol-smokeless-chain-lubricant-2705-2705-pl/",
    "paras": [
     "Røykfri høytemperatur kjedesmøring med Almasol® og andre faste smøremidler i en syntetisk bærer. Kan påføres varme kjeder."
@@ -18946,7 +19014,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp"
    ],
    "varianter": [
     {
@@ -19029,7 +19098,10 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/earthwise-eal-wire-rope-grease-3353.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-fett.webp"
    ],
    "varianter": [
     {
@@ -19207,7 +19279,9 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/wirelife-almasol-coating-grease-451-453.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp"
    ],
    "varianter": [
     {
@@ -19262,7 +19336,7 @@
    "navn": "Wirelife® Almasol® Coating Lubricant",
    "tagline": "",
    "short": "Flytende wiresmøremiddel som danner et seigt ytre belegg og beskytter mot friksjonskorrosjon, slitasje og rust, også under høy belastning og fukt.",
-   "img": "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+   "img": "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
    "href": "https://lelubricants.com/product/wirelife-almasol-coating-lubricant-2002-2002-pl/",
    "paras": [
     "Flytende wiresmøremiddel som danner et seigt ytre belegg og beskytter mot friksjonskorrosjon, slitasje og rust, også under høy belastning og fukt. Brukes gjerne sammen med Wirelife® Monolec® Penetrating Lubricant."
@@ -19299,7 +19373,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp"
    ],
    "varianter": [
     {
@@ -19376,7 +19451,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp"
    ],
    "varianter": [
     {
@@ -19533,7 +19609,9 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/2001-can.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/2001-can.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/drums-pail-trio-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-12-cans-ice-9273-reduced.webp"
    ],
    "varianter": [
     {
@@ -19760,6 +19838,9 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/h1-quincal-syn-fg-grease-4070-4072.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/4071-tube.webp",
     "https://datablad.fuglesangstech.no/le/bilder/4072-tube.webp"
    ],
@@ -19941,6 +20022,10 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/h1-quinplex-food-machinery-lubricant-4022-4025-scaled.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-40-tubes-ice-9263-reduced.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-10-tube-open-ice-9308-reduced-1.webp",
     "https://datablad.fuglesangstech.no/le/bilder/4024.webp",
     "https://datablad.fuglesangstech.no/le/bilder/4025-aerosol-th.webp",
     "https://datablad.fuglesangstech.no/le/bilder/box-12-cans-ice-9273-reduced.webp",
@@ -20108,7 +20193,9 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/h1-quinplex-high-temperature-lubricant-4051.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann-kvartfat-fat-fett.webp"
    ],
    "varianter": [
     {
@@ -20362,7 +20449,8 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/4059-can.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/4059-can.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/4059-can.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-12-cans-ice-9273-reduced.webp"
    ],
    "varianter": [
     {
@@ -21176,7 +21264,8 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/804-can.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/804-can.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/804-can.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-12-cans-ice-9273-reduced.webp"
    ],
    "varianter": [
     {
@@ -21582,7 +21671,9 @@
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart.webp",
     "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart-reduced-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart-reduced-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp"
    ],
    "varianter": [
     {
@@ -21655,7 +21746,9 @@
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart.webp",
     "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart-reduced-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart-reduced-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp"
    ],
    "varianter": [
     {
@@ -21989,7 +22082,9 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/9200-can.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/9200-can.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/9200-can.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-12-cans-ice-9273-reduced.webp"
    ],
    "varianter": [
     {
@@ -22061,7 +22156,8 @@
    "descLabel": "Merknad",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/greentastic-pail-small.webp"
    ],
    "varianter": [
     {
@@ -22134,7 +22230,8 @@
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/802-can.webp",
     "https://datablad.fuglesangstech.no/le/bilder/802-th.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/802-can.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/802-can.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-12-cans-ice-9273-reduced.webp"
    ],
    "varianter": [
     {
@@ -22217,7 +22314,8 @@
    "aliases": [],
    "bilder": [
     "https://datablad.fuglesangstech.no/le/bilder/drum-pail-duo-oil-1.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/2059-can.webp"
+    "https://datablad.fuglesangstech.no/le/bilder/2059-can.webp",
+    "https://datablad.fuglesangstech.no/le/bilder/box-12-cans-ice-9273-reduced.webp"
    ],
    "varianter": [
     {
@@ -42912,7 +43010,7 @@
    "navn": "Alkalube™",
    "tagline": "Syntetisk kompressorolje for kompressorer som håndterer alkaliske gasser og væsker.",
    "short": "Syntetisk kompressorolje for kompressorer som håndterer alkaliske gasser og væsker.",
-   "img": "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+   "img": "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp",
    "href": "",
    "paras": [
     "Alkalube™ er laget for kompressorer i alkaliske miljøer, der vanlige oljer ofte ikke beskytter godt nok. Formuleringen gir økt korrosjonsbeskyttelse for metallflater som utsettes for alkaliske væsker og gasser, og reduserer slitasje.",
@@ -42946,7 +43044,7 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -43045,7 +43143,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/barrier-fluid-fda.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/barrier-fluid-fda.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -43229,7 +43328,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -43375,7 +43475,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -43530,7 +43631,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -43823,7 +43925,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -43941,7 +44044,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -44214,7 +44318,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -44311,7 +44416,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -44620,7 +44726,7 @@
    "navn": "Max-Tuff™",
    "tagline": "Syntetisk EP-monteringsmiddel som beskytter ved montering, overhaling og første oppstart.",
    "short": "Syntetisk EP-monteringsmiddel som beskytter ved montering, overhaling og første oppstart.",
-   "img": "",
+   "img": "https://datablad.fuglesangstech.no/rpi/bilder/max-tuff.webp",
    "href": "",
    "paras": [
     "Max-Tuff™ er et syntetisk monteringsmiddel som gir beskyttelse med en gang ved montering, overhaling og første oppstart. Filmen fester seg til metallflatene, reduserer metall-mot-metall-kontakt og oppstartsslitasje, og beskytter mot rust og korrosjon.",
@@ -44653,7 +44759,9 @@
    "gradeLabel": "",
    "noLabel": "Produktkode",
    "aliases": [],
-   "bilder": [],
+   "bilder": [
+    "https://datablad.fuglesangstech.no/rpi/bilder/max-tuff.webp"
+   ],
    "varianter": [
     {
      "no": "RPAL000",
@@ -45111,7 +45219,7 @@
    "navn": "Quadrex®",
    "tagline": "Delvis syntetisk SAE 40 motorolje med lavt askeinnhold for firetakts gassmotorer.",
    "short": "Delvis syntetisk SAE 40 motorolje med lavt askeinnhold for firetakts gassmotorer.",
-   "img": "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+   "img": "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp",
    "href": "",
    "paras": [
     "Quadrex® er en delvis syntetisk SAE 40 motorolje med lavt askeinnhold for firetakts naturgassmotorer i krevende stasjonær drift.",
@@ -45144,7 +45252,7 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -45235,7 +45343,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -45400,7 +45509,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -45706,7 +45816,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/synfilm.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/synfilm.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -45962,7 +46073,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/synfilm-gt.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/synfilm-gt.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -46330,7 +46442,8 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/royal-purple-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -47669,7 +47782,10 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-spann.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat-enkelt.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -47830,7 +47946,10 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-spann.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat-enkelt.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/ibc.webp"
    ],
    "varianter": [
     {
@@ -47966,7 +48085,9 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-multi-purpose-ep-grease.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-multi-purpose-ep-grease.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-spann.webp",
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat-enkelt.webp"
    ],
    "varianter": [
     {
@@ -48043,7 +48164,7 @@
    "navn": "BioMax™ Stern Tube EAL",
    "tagline": "Miljøtilpasset syntetisk hekkrørolje (EAL) for skip, med EU Ecolabel.",
    "short": "Miljøtilpasset syntetisk hekkrørolje (EAL) for skip, med EU Ecolabel.",
-   "img": "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat.webp",
+   "img": "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat-enkelt.webp",
    "href": "",
    "paras": [
     "BioMax™ Stern Tube EAL er laget for smøring av hekkrør i marint miljø. Den er biologisk nedbrytbar og lite giftig, og gir god smøring og slitasjebeskyttelse for lagre og andre deler i hekkrøret.",
@@ -48084,7 +48205,7 @@
    "noLabel": "Produktkode",
    "aliases": [],
    "bilder": [
-    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat.webp"
+    "https://datablad.fuglesangstech.no/rpi/bilder/biomax-fat-enkelt.webp"
    ],
    "varianter": [
     {
