@@ -23747,16 +23747,16 @@
    ],
    "spec": [
     [
-     "Brukstemperatur",
-     "−73 °C til +343 °C"
-    ],
-    [
      "Flammepunkt",
      "−20 °C (spray)"
     ],
     [
      "Type",
      "Tørrfilmsmøremiddel med Almasol®"
+    ],
+    [
+     "Brukstemperatur",
+     "−73 °C til +343 °C"
     ]
    ],
    "packs": [
@@ -23765,7 +23765,8 @@
     "Fat"
    ],
    "eg": [
-    "Norsk sikkerhetsdatablad"
+    "Norsk sikkerhetsdatablad",
+    "Lavtemperatur"
    ],
    "sds": [
     [
