@@ -11876,6 +11876,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "8700: 114,70 / 15,20 mm²/s · 8730: 85,94 / 12,33 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "8700: 138 · 8730: 139"
+    ],
+    [
+     "Flammepunkt",
+     "221 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "8700: −31 °C · 8730: −36 °C"
+    ],
+    [
      "Bruksområder",
      "Dieselmotorer i kjøretøyparker, anleggs- og landbruksmaskiner"
     ],
@@ -11985,6 +12001,22 @@
     "Monograd motorolje for terrenggående dieselmotorer og luftkompressorer. Inneholder Monolec®, som danner en sterk smørefilm og reduserer friksjon, varme og slitasje."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "8430: 105,7 / 11,88 mm²/s · 8440: 165,4 / 16,10 mm²/s · 8450: 219,5 / 19,84 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "95"
+    ],
+    [
+     "Flammepunkt",
+     "8430: 218 °C · 8440: 232 °C · 8450: 246 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "8430: −27 °C · 8440: −24 °C · 8450: −18 °C"
+    ],
     [
      "Bruksområder",
      "Terrenggående dieselmotorer, luftkompressorer"
@@ -12104,6 +12136,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "8845: 109,53 / 14,27 mm²/s · 8945: 129,6 / 13,78 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "8845: 132 · 8945: 95"
+    ],
+    [
+     "Flammepunkt",
+     "8845: 230 °C · 8945: 255 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "8845: −27 °C · 8945: −18 °C"
+    ],
+    [
      "Bruksområder",
      "Gassmotorer for kraftproduksjon og gasspumping, tennpluggmotorer"
     ],
@@ -12209,6 +12257,22 @@
     "Helsyntetisk motorolje for bensinmotorer med en førsteklasses additivpakke. Gir svært god beskyttelse, ytelse og drivstoffeffektivitet."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "8511: 45,6 / 8,70 mm²/s · 8521: 47,8 / 8,90 mm²/s · 8531: 54,6 / 9,71 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "8511: 172 · 8521: 168 · 8531: 164"
+    ],
+    [
+     "Flammepunkt",
+     "8511: 226 °C · 8521: 215 °C · 8531: 215 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "8511: −48 °C · 8521: −45 °C · 8531: −45 °C"
+    ],
     [
      "Bruksområder",
      "Personbiler og bilparker, de fleste bensinmotorer"
@@ -12339,6 +12403,22 @@
     "Dieselmotorolje for forlengede skiftintervaller, utviklet for å overgå API CK-4. Gir ytelse og beskyttelse for dieselmotorer på og utenfor vei, også stasjonære motorer."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "8800 / 8801: 113,2 / 15,25 mm²/s · 8130: 83,3 / 12,22 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "8800 / 8801: 141 · 8130: 142"
+    ],
+    [
+     "Flammepunkt",
+     "221 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "8800 / 8801: −31 °C · 8130: −36 °C"
+    ],
     [
      "Bruksområder",
      "Lastebiler, anleggs-, gruve- og landbruksmaskiner, stasjonære dieselmotorer"
@@ -12481,6 +12561,10 @@
    ],
    "spec": [
     [
+     "Viskositetsindeks",
+     "165"
+    ],
+    [
      "Bruksområder",
      "Dieselmotorer i tunge kjøretøy og anleggsmaskiner"
     ],
@@ -12584,6 +12668,18 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "140 / 14,4 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "238 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−9 °C"
+    ],
+    [
      "Bruksområder",
      "Diesellokomotiver"
     ],
@@ -12673,6 +12769,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "29,00 / 5,950 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "155"
+    ],
+    [
+     "Flammepunkt",
+     "216 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−51 °C"
+    ],
+    [
      "Bruksområder",
      "Automatgir, servostyring, hydraulikkpumper"
     ],
@@ -12750,6 +12862,22 @@
     "Kraftig drivverksolje som beskytter terrenggående maskiner, enten de går med avbrudd eller kontinuerlig. Brukes i girkasser, sluttdrev, våtbremser og hydraulikk."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "7511: 38,78 / 6,14 mm²/s · 7531: 99,52 / 11,44 mm²/s · 7551: 222,74 / 19,05 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "7511: 103 · 7531: 101 · 7551: 96"
+    ],
+    [
+     "Flammepunkt",
+     "7511: 227 °C · 7531: 260 °C · 7551: 263 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "7511: −30 °C · 7531: −30 °C · 7551: −12 °C"
+    ],
     [
      "Bruksområder",
      "Tunge girkasser, våtbremser, hydraulikk, kraftuttak"
@@ -12863,6 +12991,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "36,46 / 7,66 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "186"
+    ],
+    [
+     "Flammepunkt",
+     "221 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−48 °C"
+    ],
+    [
      "Bruksområder",
      "Automatgir i personbiler og lette lastebiler"
     ],
@@ -12948,6 +13092,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "95,10 / 14,80 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "163"
+    ],
+    [
+     "Flammepunkt",
+     "238 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−42 °C"
+    ],
+    [
      "Bruksområder",
      "Manuelle girkasser i lastebiler, busser og terrenggående utstyr"
     ],
@@ -13029,6 +13189,22 @@
     "Ren mineralsk girolje uten EP-tilsetning, med rust- og oksidasjonshemmere og slitasjereduserende tilsetninger. For gir der produsenten krever ren mineralolje."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "230,2 / 19,98 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "100"
+    ],
+    [
+     "Flammepunkt",
+     "280 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−18 °C"
+    ],
     [
      "Bruksområder",
      "Girkasser som krever ren mineralolje (ikke GL-4/GL-5)"
@@ -13140,6 +13316,14 @@
     "Girolje som gir langvarig beskyttelse over et bredt temperaturområde, blant annet i lukkede snekkegir, dampsylindre og saltvannspumper."
    ],
    "spec": [
+    [
+     "Flammepunkt",
+     "285 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−15 °C"
+    ],
     [
      "Bruksområder",
      "Snekkegir, dampsylindre, saltvannspumper"
@@ -13263,6 +13447,22 @@
     "Høytytende industriell girolje i viskositet ISO VG 46 til 1500, for gir og lagre som krever en termisk stabil olje under høy temperatur og belastning. Inneholder Duolec®, som gir både slitasjereduksjon og EP-beskyttelse."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "1601: 48,30 / 7,35 mm²/s · 1602 / 1302: 71,40 / 9,25 mm²/s · 1603: 105,0 / 11,8 mm²/s · 1604 / 1304: 157,5 / 15,8 mm²/s · 1605: 231,0 / 20,8 mm²/s · 1606: 336,0 / 27,0 mm²/s · 1607: 483,0 / 35,0 mm²/s · 1608: 714,0 / 46,4 mm²/s · 1609: 1 050 / 61,6 mm²/s · 1610: 1 575 / 84,0 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "1601: 113 · 1602 / 1302: 105 · 1603: 101 · 1604 / 1304: 103 · 1605: 105 · 1606: 107 · 1607: 109 · 1608: 112 · 1609: 116 · 1610: 122"
+    ],
+    [
+     "Flammepunkt",
+     "210 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "1601: −30 °C · 1602 / 1302: −27 °C · 1603: −24 °C · 1604 / 1304: −21 °C · 1605: −18 °C · 1606: −18 °C · 1607: −15 °C · 1608: −12 °C · 1609: −12 °C · 1610: −9 °C"
+    ],
     [
      "Bruksområder",
      "Lukkede girkasser, kullmøller, homogenisatorer, planetgir, oljesmurte lagre"
@@ -13560,6 +13760,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "9705: 227 / 41,9 mm²/s · 9706: 339 / 61,6 mm²/s · 9707: 477 / 83,0 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "9705: 242 · 9706: 252 · 9707: 262"
+    ],
+    [
+     "Flammepunkt",
+     "275 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "9705: −39 °C · 9706: −42 °C · 9707: −30 °C"
+    ],
+    [
      "Bruksområder",
      "Lukkede gir (spesielt snekkegir), tekstilmaskiner, kjeder, ovnslagre"
     ],
@@ -13702,6 +13918,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "70 / 10,9 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "147"
+    ],
+    [
+     "Flammepunkt",
+     "236 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−42 °C"
+    ],
+    [
      "Bruksområder",
      "Kullmøller og tungt belastede girkasser"
     ],
@@ -13813,6 +14045,22 @@
     "Helsyntetisk girolje med Duolec®, som gir både slitasjereduksjon og EP-beskyttelse. For tungt belastede girkasser i ekstreme temperaturer."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "9815: 156 / 20,6 mm²/s · 9822: 227 / 26,7 mm²/s · 9832: 324 / 35,4 mm²/s · 9846: 472 / 47,9 mm²/s · 9868: 717 / 67,4 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "9815: 153 · 9822: 151 · 9832: 154 · 9846: 160 · 9868: 165"
+    ],
+    [
+     "Flammepunkt",
+     "9815: 229 °C · 9822: 240 °C · 9832: 241 °C · 9846: 240 °C · 9868: 244 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "9815: −37 °C · 9822: −37 °C · 9832: −33 °C · 9846: −29 °C · 9868: −24 °C"
+    ],
     [
      "Bruksområder",
      "Kullmøller og tungt belastede girkasser"
@@ -13990,6 +14238,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "703: 147,6 / 15,00 mm²/s · 704: 403,5 / 28,25 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "≥95"
+    ],
+    [
+     "Flammepunkt",
+     "703: 201 °C · 704: 204 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "703: −33 °C · 704: −15 °C"
+    ],
+    [
      "Bruksområder",
      "Differensialer og girkasser i kjøretøy og anleggsmaskiner, industrigir"
     ],
@@ -14121,6 +14385,18 @@
     "Helsyntetisk girolje for tunge girkasser og differensialer i krevende drift, også ved svært høye og lave temperaturer."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "9919: 100,0 / 15,0 mm²/s · 9923: 190,0 / 26,0 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "9919: 157 · 9923: 171"
+    ],
+    [
+     "Stivnepunkt",
+     "9919: −54 °C · 9923: −45 °C"
+    ],
     [
      "Bruksområder",
      "Differensialer og ikke-synkroniserte girkasser i lastebiler og anleggsmaskiner"
@@ -14355,6 +14631,22 @@
    ],
    "spec": [
     [
+     "Fortykker",
+     "Pyrogen silika"
+    ],
+    [
+     "NLGI-klasse",
+     "0.5"
+    ],
+    [
+     "Dryppunkt",
+     "over 316 °C"
+    ],
+    [
+     "Flammepunkt",
+     "233 °C"
+    ],
+    [
      "Bruksområder",
      "Ringboring, slitasjeputer, stoppklosser og tetninger i roterovner"
     ],
@@ -14452,6 +14744,18 @@
     "Syntetisk smøremiddel for store åpne gir på roterovner og annet tungt utstyr ved høy temperatur."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "24 900 / 860 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "208"
+    ],
+    [
+     "Flammepunkt",
+     "196 °C"
+    ],
     [
      "Bruksområder",
      "Ovnsgir i kraftverk, gruvedrift, sement og kjemisk industri"
@@ -14552,6 +14856,18 @@
     "Kraftig syntetisk fett for store, åpne gir i gruvedrift, mineralforedling og sementindustri. Gir svært god slitasjebeskyttelse, høy bæreevne og god heft."
    ],
    "spec": [
+    [
+     "Fortykker",
+     "Bentone"
+    ],
+    [
+     "Flammepunkt",
+     "5182: 224 °C · 5180: 110 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "3 °C"
+    ],
     [
      "Bruksområder",
      "Åpne gir på kulemøller og ovner, glidebaner, siler"
@@ -14881,6 +15197,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "4932: 33,0 / 5,70 mm²/s · 4933: 47,1 / 7,03 mm²/s · 4934: 69,5 / 8,92 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "≥95"
+    ],
+    [
+     "Flammepunkt",
+     "4932: 214 °C · 4933: 219 °C · 4934: 224 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "4932: −30 °C · 4933: −27 °C · 4934: −24 °C"
+    ],
+    [
      "Bruksområder",
      "Mobile og stasjonære hydraulikksystemer"
     ],
@@ -15009,6 +15341,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "38,2 / 6,5 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "122"
+    ],
+    [
+     "Flammepunkt",
+     "224 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−45 °C"
+    ],
+    [
      "Bruksområder",
      "Tunge mobile hydraulikksystemer"
     ]
@@ -15095,6 +15443,22 @@
     "Hydraulikkolje med høy viskositetsindeks som beskytter mot vann, rust, korrosjon og oksidasjon. Inneholder Monolec® og fungerer godt over et bredt temperaturområde."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "6522: 22,0 / 7,50 mm²/s · 6532: 32,2 / 6,31 mm²/s · 6546: 46,3 / 8,14 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "6522: 350 · 6532: 150 · 6546: 150"
+    ],
+    [
+     "Flammepunkt",
+     "6522: 150 °C · 6532: 214 °C · 6546: 219 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "6522: under −60 °C · 6532: −42 °C · 6546: −42 °C"
+    ],
     [
      "Bruksområder",
      "Anleggsmaskiner, trucker, kranbiler og stasjonære anlegg"
@@ -15222,6 +15586,22 @@
     "Langvarig, ikke-skummende hydraulikkolje med svært god beskyttelse mot vann, rust, korrosjon og oksidasjon. Inneholder Monolec®."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "6132: 32,70 / 5,70 mm²/s · 6146: 46,8 / 7,10 mm²/s · 6168: 68,8 / 8,85 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "≥100"
+    ],
+    [
+     "Flammepunkt",
+     "6132: 214 °C · 6146: 219 °C · 6168: 224 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "6132: −39 °C · 6146: −36 °C · 6168: −30 °C"
+    ],
     [
      "Bruksområder",
      "Hydraulikkpumper og -anlegg, trucker, anleggsmaskiner"
@@ -15351,6 +15731,14 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "68,0 / 8,90 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "≥100"
+    ],
+    [
      "Bruksområder",
      "Vannkraftverk, flomluker, offshore, sluser, mudring og skogsmaskiner"
     ],
@@ -15444,6 +15832,22 @@
     "Langvarig olje for tunge girkasser, kombinerte gir- og hydraulikksystemer med våtbremser, og hydraulikk, også under krevende forhold."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "61,3 / 9,8 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "130"
+    ],
+    [
+     "Flammepunkt",
+     "223 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−36 °C"
+    ],
     [
      "Bruksområder",
      "Girkasser, våtbremser, hydraulikk, servostyring og kraftuttak"
@@ -15540,6 +15944,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "151 / 14,61 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "95"
+    ],
+    [
+     "Flammepunkt",
+     "274 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−18 °C"
+    ],
+    [
      "Bruksområder",
      "Turbiner, sirkulasjonssystemer, pumper og girsystemer"
     ],
@@ -15616,6 +16036,22 @@
     "Rust- og oksidasjonshemmet (R&O) turbinolje av parafinsk baseolje, med god vannutskilling og skumdemping. Bedre enn vanlige R&O-turbinoljer."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "4941: 31,73 / 5,35 mm²/s · 4943: 67,88 / 8,69 mm²/s · 4946: 225,1 / 19,11 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "95"
+    ],
+    [
+     "Flammepunkt",
+     "4941: 224 °C · 4943: 240 °C · 4946: 280 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "4941: −30 °C · 4943: −24 °C · 4946: −15 °C"
+    ],
     [
      "Bruksområder",
      "Turbiner, sirkulasjonssystemer, pumper og girsystemer"
@@ -15729,6 +16165,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "6481: 31,97 / 5,46 mm²/s · 6482: 45,30 / 6,76 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "6481: 105 · 6482: 102"
+    ],
+    [
+     "Flammepunkt",
+     "232 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−24 °C"
+    ],
+    [
      "Bruksområder",
      "Gassturbiner, kombikraftverk, sentrifugalkompressorer"
     ],
@@ -15825,6 +16277,18 @@
     "Turbinolje med lav giftighet og ytelse på nivå med vanlige turbinoljer."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "6412: 45,63 / 6,910 mm²/s · 6413: 68,58 / 8,980 mm²/s · 6414: 98,70 / 11,40 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "95"
+    ],
+    [
+     "Flammepunkt",
+     "6412: 235 °C · 6413: 238 °C · 6414: 238 °C"
+    ],
     [
      "Bruksområder",
      "Vannturbiner, generatorer, turbinregulatorer, brønnpumper og renseanlegg"
@@ -15933,6 +16397,10 @@
    ],
    "spec": [
     [
+     "Viskositetsindeks",
+     "100"
+    ],
+    [
      "Bruksområder",
      "Sentrifugale luftkompressorer (bl.a. Ingersoll-Rand Centac)"
     ]
@@ -16015,6 +16483,22 @@
     "Allsidig R&O-olje for kompressorer og sirkulasjonssystemer som motvirker slitasje fra høy temperatur, vann, forurensning og høy belastning. Finnes i sju viskositeter."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "6401: 31,87 / 5,34 mm²/s · 6402: 45,23 / 6,72 mm²/s · 6403: 67,60 / 8,63 mm²/s · 6404: 98,27 / 11,42 mm²/s · 6405: 150,1 / 14,95 mm²/s · 6406: 225,6 / 19,67 mm²/s · 6407: 325,7 / 25,08 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "95"
+    ],
+    [
+     "Flammepunkt",
+     "6401: 210 °C · 6402: 216 °C · 6403: 224 °C · 6404: 238 °C · 6405: 246 °C · 6406: 244 °C · 6407: 246 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "6401: −30 °C · 6402: −24 °C · 6403: −24 °C · 6404: −15 °C · 6405: −12 °C · 6406: −12 °C · 6407: −12 °C"
+    ],
     [
      "Bruksområder",
      "Luftkompressorer, lagre, vifter, sirkulasjonssystemer og girkasser"
@@ -16195,6 +16679,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "6461: 29,73 / 5,140 mm²/s · 6462: 46,12 / 6,820 mm²/s · 6463: 69,10 / 8,830 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "95"
+    ],
+    [
+     "Flammepunkt",
+     "6461: 228 °C · 6462: 234 °C · 6463: 238 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "6461: −30 °C · 6462: −30 °C · 6463: −24 °C"
+    ],
+    [
      "Bruksområder",
      "Turbingeneratorer, sirkulasjonssystemer, sentrifugalkompressorer"
     ],
@@ -16306,6 +16806,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "19 800 / 650 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "188"
+    ],
+    [
+     "Flammepunkt",
+     "215 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "3 °C"
+    ],
+    [
      "Bruksområder",
      "Turbinrotorer, generatorer, vifter og lagre"
     ],
@@ -16382,6 +16898,14 @@
    ],
    "spec": [
     [
+     "Viskositet ved 40 °C",
+     "5,15 mm²/s"
+    ],
+    [
+     "Stivnepunkt",
+     "−30 °C"
+    ],
+    [
      "Bruksområder",
      "Skylling før bytte av kompressor-, gir-, hydraulikk-, motor- og turbinolje"
     ]
@@ -16457,6 +16981,18 @@
     "Vannbestandig aluminiumkompleksfett laget for sentralsmøreanlegg, med jevn pumpbarhet og god beskyttelse."
    ],
    "spec": [
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "120,0 / 12,50 mm²/s"
+    ],
+    [
+     "Dryppunkt",
+     "4701: 232 °C · 4702: 218 °C · 4700: 191 °C"
+    ],
+    [
+     "Flammepunkt",
+     "260 °C"
+    ],
     [
      "Bruksområder",
      "Sentralsmøreanlegg, pumpbart EP-fett, kalde forhold"
@@ -16609,6 +17145,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "6200: 155,0 / 14,90 mm²/s · 6190: 230,2 / 19,30 mm²/s · 6140: 335,1 / 24,55 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "95"
+    ],
+    [
+     "Flammepunkt",
+     "6200: 262 °C · 6190: 268 °C · 6140: 268 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−12 °C"
+    ],
+    [
      "Bruksområder",
      "Sirkulasjonssystemer på papirmaskiner, skopresser"
     ]
@@ -16713,6 +17265,10 @@
    ],
    "spec": [
     [
+     "Viskositet ved 100 °C",
+     "11,33 mm²/s"
+    ],
+    [
      "Bruksområder",
      "Fjellbor, pigghammere og annet luftverktøy"
     ],
@@ -16792,6 +17348,14 @@
    ],
    "spec": [
     [
+     "Flammepunkt",
+     "101 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−39 °C"
+    ],
+    [
      "Bruksområder",
      "Spindler i verktøymaskiner, lavtrykkshydraulikk"
     ]
@@ -16866,6 +17430,22 @@
     "Allsidig syntetisk industriolje som forlenger levetiden på utstyr utsatt for høy temperatur, forurensning og belastning. Finnes i mange viskositeter."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "9032: 32,3 / 6,1 mm²/s · 9046: 46,8 / 8,1 mm²/s · 9068: 68,0 / 10,8 mm²/s · 9100: 100,0 / 14,9 mm²/s · 9150: 152 / 20,6 mm²/s · 9220: 221 / 27,0 mm²/s · 9320: 321 / 36,5 mm²/s · 9460: 461 / 47,6 mm²/s · 9680: 680 / 78,5 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "9032: 140 · 9046: 145 · 9068: 148 · 9100: 155 · 9150: 157 · 9220: 157 · 9320: 160 · 9460: 161 · 9680: 199"
+    ],
+    [
+     "Flammepunkt",
+     "9032: 246 °C · 9046: 249 °C · 9068: 244 °C · 9100: 243 °C · 9150: 243 °C · 9220: 243 °C · 9320: 243 °C · 9460: 241 °C · 9680: 246 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "9032: −57 °C · 9046: −51 °C · 9068: −45 °C · 9100: −42 °C · 9150: −39 °C · 9220: −33 °C · 9320: −27 °C · 9460: −24 °C · 9680: −42 °C"
+    ],
     [
      "Bruksområder",
      "Luftkompressorer, lagre, kjeder, girkasser, hydraulikk og vakuumpumper"
@@ -17068,6 +17648,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "22,86 / 4,48 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "113"
+    ],
+    [
+     "Flammepunkt",
+     "208 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−24 °C"
+    ],
+    [
      "Bruksområder",
      "Vakuumpumper med væskering"
     ],
@@ -17228,6 +17824,22 @@
     "Kraftig flerbruks industriolje med langvarig slitasjebeskyttelse mot høy temperatur, vann, forurensning og belastning. Finnes i sju viskositeter."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "6801: 32,35 / 5,49 mm²/s · 6802: 45,19 / 6,79 mm²/s · 6803: 64,66 / 8,57 mm²/s · 6804: 98,59 / 11,27 mm²/s · 6805: 150,1 / 14,83 mm²/s · 6806: 217,2 / 18,90 mm²/s · 6807: 335,2 / 24,99 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "95"
+    ],
+    [
+     "Flammepunkt",
+     "6801: 210 °C · 6802: 224 °C · 6803: 218 °C · 6804: 224 °C · 6805: 224 °C · 6806: 218 °C · 6807: 216 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "6801: −33 °C · 6802: −36 °C · 6803: −30 °C · 6804: −27 °C · 6805: −24 °C · 6806: −24 °C · 6807: −21 °C"
+    ],
     [
      "Bruksområder",
      "Kompressorer, lagre, vifter, sirkulasjonssystemer og kraner"
@@ -17399,6 +18011,18 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "15,5 / 2,97 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "193 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−29 °C"
+    ],
+    [
      "Bruksområder",
      "Asfaltverk, trykkstøping, plast-, papir- og gummiproduksjon"
     ]
@@ -17476,6 +18100,18 @@
     "Svært oksidasjonsbestandig isolasjons- og kjøleolje for elektrisk utstyr, med god varmeoverføring."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "9,60 / 2,40 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "152 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−60 °C"
+    ],
     [
      "Bruksområder",
      "Oljefylte transformatorer og elektrisk utstyr, dykkpumper"
@@ -17557,6 +18193,18 @@
     "Vannbestandig fett som går kjølig og lenge, forlenger smøreintervallene og kan gi opptil tre ganger lengre lagerlevetid. Stivner ikke med alderen."
    ],
    "spec": [
+    [
+     "Fortykker",
+     "Litiumkompleks"
+    ],
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "144,0 / 11,70 mm²/s"
+    ],
+    [
+     "Dryppunkt",
+     "3752: 282 °C · 3751: 260 °C · 3750: 218 °C"
+    ],
     [
      "Bruksområder",
      "Chassis, hjullagre, forakslinger, kardangledd, skuffebolter og lagre"
@@ -17698,6 +18346,22 @@
     "Kalsiumsulfonatkompleksfett med faste smøremidler for tunge mobile maskiner under høy temperatur, høy belastning og vann."
    ],
    "spec": [
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "143,5 / 14,39 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "98"
+    ],
+    [
+     "Dryppunkt",
+     "316 °C"
+    ],
+    [
+     "Flammepunkt",
+     "260 °C"
+    ],
     [
      "Bruksområder",
      "Anleggs-, gruve- og landbruksmaskiner, gravemaskiner, knusere og transportører"
@@ -17967,6 +18631,14 @@
     "Kraftig syntetisk fett med LEs egne additiver Almasol® og Quinplex®, for optimal ytelse under ekstreme driftsforhold."
    ],
    "spec": [
+    [
+     "Baseoljens viskositet ved 40 °C",
+     "460 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "232 °C"
+    ],
     [
      "Bruksområder",
      "Automatiske smøresystemer, tungt belastede lagre i kulde, girkasser som krever flytende fett"
@@ -18262,6 +18934,26 @@
    ],
    "spec": [
     [
+     "Fortykker",
+     "Bentonittleire"
+    ],
+    [
+     "NLGI-klasse",
+     "2"
+    ],
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "7 630 / 210,0 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "204 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−6 °C"
+    ],
+    [
      "Bruksområder",
      "Store åpne gir, ovnskjeder, kabler, glideflater og varme lagre"
     ],
@@ -18373,6 +19065,14 @@
     "Allsidig, langvarig fett som gir mindre stans og lavere vedlikeholdskostnader. Den røde fargen viser når nytt fett presser ut det gamle."
    ],
    "spec": [
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "144 / 11,7 mm²/s"
+    ],
+    [
+     "Dryppunkt",
+     "177 °C"
+    ],
     [
      "Bruksområder",
      "Lagre og chassispunkter"
@@ -18629,6 +19329,10 @@
    ],
    "spec": [
     [
+     "Dryppunkt",
+     "316 °C"
+    ],
+    [
      "Bruksområder",
      "Lagre, smiutstyr, verktøymaskiner, presser og valseverk"
     ],
@@ -18763,6 +19467,14 @@
    ],
    "spec": [
     [
+     "NLGI-klasse",
+     "2"
+    ],
+    [
+     "Baseoljens viskositet ved 40 °C",
+     "100 mm²/s"
+    ],
+    [
      "Bruksområder",
      "Lagre i elektromotorer, generatorer, dynamoer og startmotorer"
     ]
@@ -18869,6 +19581,14 @@
     "Allsidig, langvarig litiumkompleksfett med EP-egenskaper for landbruk, kjøretøy, industri og marine bruk, over et bredt temperaturområde."
    ],
    "spec": [
+    [
+     "NLGI-klasse",
+     "2"
+    ],
+    [
+     "Baseoljens viskositet ved 40 °C",
+     "129,4 mm²/s"
+    ],
     [
      "Bruksområder",
      "Transportører, elektromotorer, vifter, vinsjer, kraner og hjullagre"
@@ -18984,6 +19704,22 @@
     "Syntetisk smøremiddel for kjeder og transportører i høy temperatur, der selv de beste mineraloljene oksiderer raskt og etterlater avleiringer."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "82,00 / 14,30 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "180"
+    ],
+    [
+     "Flammepunkt",
+     "262 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−34 °C"
+    ],
     [
      "Bruksområder",
      "Kjeder og transportører i høy temperatur, livstidssmurte lagre"
@@ -19259,6 +19995,10 @@
    ],
    "spec": [
     [
+     "Flammepunkt",
+     "91 °C"
+    ],
+    [
      "Bruksområder",
      "Ovnskjeder i næringsmiddelindustri og bakerier, industriovner"
     ],
@@ -19344,6 +20084,10 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "266 / 109 mm²/s"
+    ],
+    [
      "Bruksområder",
      "Varme kjeder og ovnskjeder"
     ],
@@ -19428,6 +20172,22 @@
    ],
    "spec": [
     [
+     "Fortykker",
+     "Aluminiumkompleks"
+    ],
+    [
+     "NLGI-klasse",
+     "0"
+    ],
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "128,5 / 20,4 mm²/s"
+    ],
+    [
+     "Dryppunkt",
+     "232 °C"
+    ],
+    [
      "Bruksområder",
      "Wire, kjeder og kabler ved og over vann"
     ],
@@ -19508,6 +20268,22 @@
     "Syntetisk smøremiddel for ovnskjeder i høy temperatur, som trenger inn, holder seg termisk stabilt og reduserer energiforbruket."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "205,3 / 18,77 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "101"
+    ],
+    [
+     "Flammepunkt",
+     "300 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−18 °C"
+    ],
     [
      "Bruksområder",
      "Bakeriovner, ovnskjeder, sentralsmøreanlegg"
@@ -19601,6 +20377,22 @@
     "Belegningsfett for wire og kjetting med Almasol®, som har enorm bæreevne og beskytter mot slitasje og korrosjon."
    ],
    "spec": [
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "144,0 / 11,70 mm²/s"
+    ],
+    [
+     "Dryppunkt",
+     "82 °C"
+    ],
+    [
+     "Flammepunkt",
+     "453: 203 °C · 452: 204 °C · 451: 204 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−9 °C"
+    ],
     [
      "Bruksområder",
      "Wire, kjedeledd, pinner, foringer og kabelskiver"
@@ -19714,6 +20506,14 @@
     "Flytende wiresmøremiddel som danner et seigt ytre belegg og beskytter mot friksjonskorrosjon, slitasje og rust, også under høy belastning og fukt. Brukes gjerne sammen med Wirelife® Monolec® Penetrating Lubricant."
    ],
    "spec": [
+    [
+     "Flammepunkt",
+     "60 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "9 °C"
+    ],
     [
      "Bruksområder",
      "Wire i gruvedrift, anlegg, kraner og marine miljøer"
@@ -19870,6 +20670,18 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "156,4 / 18,00 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "210 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−15 °C"
+    ],
+    [
      "Bruksområder",
      "Wire, kabler og kjeder som ofte utsettes for vær og vann"
     ]
@@ -19942,6 +20754,14 @@
     "Penetrerende wiresmøremiddel med Monolec®, som trenger inn i kjernen av wiren og reduserer friksjon, varme og slitasje."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "210,7 / 15,51 mm²/s"
+    ],
+    [
+     "Stivnepunkt",
+     "−18 °C"
+    ],
     [
      "Bruksområder",
      "Wire og kabler under høy belastning, kjeder i alle størrelser"
@@ -20033,6 +20853,22 @@
     "Matvaregodkjent maskinolje utviklet for smøresystemet i Angelus-falsemaskiner. Emulgerer vann fullstendig og gir god slitasje-, rust- og oksidasjonsbeskyttelse."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "150 / 15,9 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "110"
+    ],
+    [
+     "Flammepunkt",
+     "218 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−21 °C"
+    ],
     [
      "Bruksområder",
      "Angelus-falsemaskiner"
@@ -20163,6 +20999,26 @@
     "Matvaregodkjent syntetisk fett med kalsiumsulfonatkompleks og Quinplex®. Høyt dryppunkt, svært gode EP-egenskaper og god vannbestandighet."
    ],
    "spec": [
+    [
+     "Fortykker",
+     "Kalsiumsulfonat"
+    ],
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "100 / 13,8 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "139"
+    ],
+    [
+     "Dryppunkt",
+     "over 316 °C"
+    ],
+    [
+     "Flammepunkt",
+     "252 °C"
+    ],
     [
      "Bruksområder",
      "Blandere, kokere, fylle-, tappe- og pakkemaskiner"
@@ -20342,6 +21198,18 @@
     "Halvsyntetisk matvaregodkjent fett for et bredt temperaturområde, som beskytter mot fukt og andre tøffe forhold i næringsmiddelindustrien."
    ],
    "spec": [
+    [
+     "Baseoljens viskositet 40 / 100 °C",
+     "69,1 / 8,4 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "216 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−30 °C"
+    ],
     [
      "Bruksområder",
      "Blandere, flaskevaskere, transportører og kokere"
@@ -20932,6 +21800,22 @@
    ],
    "spec": [
     [
+     "Viskositet 40 / 100 °C",
+     "4150: 161,3 / 20,27 mm²/s · 4220: 238,2 / 27,12 mm²/s · 4320: 341,1 / 36,12 mm²/s · 4460: 488,2 / 48,64 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "4150: 146 · 4220: 147 · 4320: 152 · 4460: 156"
+    ],
+    [
+     "Flammepunkt",
+     "over 240 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "4150: −36 °C · 4220: −33 °C · 4320: −30 °C · 4460: −30 °C"
+    ],
+    [
      "Bruksområder",
      "Lagre, girkasser, åpne gir, kjeder og ventiler"
     ],
@@ -21110,6 +21994,22 @@
     "Syntetisk matvaregodkjent olje i ISO VG 22, 32, 46 og 68, som fester seg til utstyret og gir vannbestandig beskyttelse mot oksidasjon, rust og slitasje."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "4031: 22,0 / 4,6 mm²/s · 4032: 32,08 / 6,07 mm²/s · 4046: 46,23 / 7,73 mm²/s · 4068: 69,58 / 10,61 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "4031: 127 · 4032: 138 · 4046: 135 · 4068: 138"
+    ],
+    [
+     "Flammepunkt",
+     "4031: 219 °C · 4032: 232 °C · 4046: 276 °C · 4068: 283 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "4031: −78 °C · 4032: høyst −60 °C · 4046: høyst −54 °C · 4068: høyst −48 °C"
+    ],
     [
      "Bruksområder",
      "Lagre, kjeder, skruekompressorer, hydraulikk, glidebaner og vakuumpumper"
@@ -21451,6 +22351,22 @@
     "Ren, ikke-flekkende hvit olje for næringsmiddelutstyr der tilfeldig kontakt med mat kan forekomme. Inneholder Quinplex®."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "4010: 45,37 / 6,82 mm²/s · 4020: 67,33 / 8,95 mm²/s · 4030: 98,01 / 11,46 mm²/s · 4040: 157,36 / 16,50 mm²/s"
+    ],
+    [
+     "Viskositetsindeks",
+     "4010: 105 · 4020: 107 · 4030: 104 · 4040: 111"
+    ],
+    [
+     "Flammepunkt",
+     "4010: 204 °C · 4020: 216 °C · 4030: 227 °C · 4040: 221 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "4010: −36 °C · 4020: −30 °C · 4030: −30 °C · 4040: −30 °C"
+    ],
     [
      "Bruksområder",
      "Lagre, kjeder, kompressorer, ventiler, vakuumpumper og hydraulikk"
@@ -21902,6 +22818,18 @@
    ],
    "spec": [
     [
+     "Viskositet ved 40 °C",
+     "205,1 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "300 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−39 °C"
+    ],
+    [
      "Bruksområder",
      "Bakeriovner, ovnskjeder, rammekjeder og sentralsmøreanlegg"
     ],
@@ -22043,6 +22971,14 @@
    ],
    "spec": [
     [
+     "Flammepunkt",
+     "63 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−27 °C"
+    ],
+    [
      "Bruksområder",
      "Dieselbiler, lastebiler, anleggsmaskiner, stasjonære motorer og dieseltanker"
     ]
@@ -22122,6 +23058,14 @@
    ],
    "spec": [
     [
+     "Flammepunkt",
+     "63 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−27 °C"
+    ],
+    [
      "Bruksområder",
      "Dieselbiler, lastebiler, anleggsmaskiner, stasjonære motorer og dieseltanker"
     ]
@@ -22197,6 +23141,10 @@
    ],
    "spec": [
     [
+     "Flammepunkt",
+     "79 °C"
+    ],
+    [
      "Bruksområder",
      "Diesel- og bensinmotorer"
     ]
@@ -22269,6 +23217,10 @@
     "Smørestaver med Almasol® som smelter og smører ringboringen i roterovner og tørker. Forhindrer uplanlagt stans og reduserer kostnader."
    ],
    "spec": [
+    [
+     "Flammepunkt",
+     "204 °C"
+    ],
     [
      "Bruksområder",
      "Ringboring i roterovner og tørker"
@@ -22699,6 +23651,10 @@
    ],
    "spec": [
     [
+     "Flammepunkt",
+     "71 °C"
+    ],
+    [
      "Bruksområder",
      "Kjeder, transportører, landbruks- og industriutstyr, verksteder, marine miljøer"
     ],
@@ -22786,6 +23742,18 @@
     "Rengjøringsmiddel for varmeoverføringsanlegg, som fjerner avleiringer før påfylling av ny varmeoverføringsolje."
    ],
    "spec": [
+    [
+     "Viskositet 40 / 100 °C",
+     "31 / 5,7 mm²/s"
+    ],
+    [
+     "Flammepunkt",
+     "230 °C"
+    ],
+    [
+     "Stivnepunkt",
+     "−33 °C"
+    ],
     [
      "Bruksområder",
      "Varmeoverføringsanlegg i asfalt-, trykkstøpe-, plast- og papirindustri"
@@ -39983,6 +40951,10 @@
     [
      "NLGI-klasse",
      "2"
+    ],
+    [
+     "Dryppunkt",
+     "minst 260 °C"
     ],
     [
      "Brukstemperatur",
