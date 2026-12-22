@@ -37,7 +37,7 @@ function splice(live, NEW) {   // bytt ut kodeblokken på siden med lokal kode (
     const ren = x => JSON.parse(JSON.stringify(x, (k, v) => (typeof v === 'function' ? undefined : v)));
     const prod = K.produkter().map(x => {
       const o = {};
-      ['id', 'sup', 'supNavn', 'grp', 'kat', 'code', 'navn', 'tagline', 'short', 'img', 'href', 'paras', 'spec', 'packs', 'eg', 'sds', 'pds', 'cert', 'manual',
+      ['id', 'sup', 'supNavn', 'grp', 'fg', 'kat', 'fk', 'code', 'navn', 'tagline', 'short', 'img', 'href', 'paras', 'spec', 'packs', 'eg', 'sds', 'pds', 'cert', 'manual',
        'gradeLabel', 'noLabel', 'descLabel', 'vintro', 'aliases', 'fyll', 'fettValg'].forEach(k => { if (x[k] !== undefined) o[k] = ren(x[k]); });
       o.bilder = [x.img].concat((x.extra || []).map(e => e.src)).filter(Boolean);
       o.varianter = (x.variants || []).map(v => ({ no: v.no, grade: v.grade, desc: v.desc, packs: v.packs || [], orig: v.orig }));

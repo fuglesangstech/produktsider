@@ -55,7 +55,9 @@ function tilbud(p, v) {
   while (r.length && r[r.length - 1] === '') r.pop();
   return WWW + '/tilbud#legg=' + b64url(JSON.stringify([r]));
 }
-const katUrl = p => WWW + '/produkter?lev=' + encodeURIComponent(p.sup) + '&kat=' + encodeURIComponent(p.kat);
+// vk: visningskategorien fra /produkter (p.fk, felles for alle leverandører). p.kat er leverandørens kategori og brukes bare av erFett/erOlje.
+const vk = p => p.fk || p.kat;
+const katUrl = p => WWW + '/produkter?lev=' + encodeURIComponent(p.sup) + '&kat=' + encodeURIComponent(vk(p));
 const levUrl = p => WWW + '/produkter?lev=' + encodeURIComponent(p.sup);
 const sideUrl = p => BASE + encodeURIComponent(p.id) + '/';
 const kanonisk = p => EGNE[p.id] ? WWW + EGNE[p.id].replace(/#.*$/, '') : sideUrl(p);
@@ -162,7 +164,7 @@ function produktside(p) {
   const docs = dokListe('Sikkerhetsdatablad (SDS)', p.sds, 'Sikkerhetsdatablad') + dokListe('Produktdatablad (PDS)', p.pds, 'Produktdatablad') + dokListe('Bruksanvisning', p.manual, 'Bruksanvisning') + dokListe('Sertifikater og godkjenninger', p.cert, 'Sertifikat');
   const res = (p.ressurser || []).slice(0, 8);
   const resHtml = res.length ? `<section class="sec"><h2>Case studies og fagstoff</h2><ul class="docs">${res.map(r => `<li><a href="${esc(r.url)}"${/^https:\/\/www\.fuglesangstech\.no\//.test(r.url) ? '' : ' target="_blank" rel="noopener"'}><span class="t">${esc(r.navn)}</span><span class="m">${esc([r.gruppe, r.sprak].filter(Boolean).join(' · '))}</span></a></li>`).join('')}</ul></section>` : '';
-  const flere = P.filter(x => x.id !== p.id && x.sup === p.sup && x.kat === p.kat && !x.utgatt).slice(0, 8);
+  const flere = P.filter(x => x.id !== p.id && x.sup === p.sup && vk(x) === vk(p) && !x.utgatt).slice(0, 8);
   const ut = p.utgatt ? `<div class="utg" role="note"><b>Utgår</b><p>${esc(p.utgatt.tekst)}</p>${p.utgatt.alt.length ? '<p>Vi anbefaler i stedet:</p><ul>' + p.utgatt.alt.map(a => `<li><a href="${rel}${encodeURIComponent(a.id)}/">${esc(BYID[a.id] ? merke(BYID[a.id]) : a.navn)}</a>${a.hvorfor ? ' – ' + esc(a.hvorfor.charAt(0).toLowerCase() + a.hvorfor.slice(1)) : ''}</li>`).join('') + '</ul>' : ''}${p.utgatt.merknad ? `<small>${esc(p.utgatt.merknad)}</small>` : ''}</div>` : '';
   const k = p.kontakt;
   const kontakt = k ? `<section class="sec kontakt">${k.bilde ? `<img src="${esc(BILDE_CDN + k.bilde)}?format=200w" alt="" width="72" height="72" loading="lazy">` : ''}<div><b>${esc(k.navn)}</b>${esc([k.tittel, k.omr].filter(Boolean).join(', '))}<br>${k.tlf ? `<a href="tel:${esc(k.tlf.replace(/\s/g, ''))}">${esc(k.tlf)}</a>` : ''}${k.tlf && k.epost ? ' · ' : ''}${k.epost ? `<a href="mailto:${esc(k.epost)}">${esc(k.epost)}</a>` : ''}</div><a class="btn light" href="${esc(tilbud(p, null))}">Be om tilbud</a></section>` : '';
@@ -171,7 +173,7 @@ function produktside(p) {
   const egen = EGNE[p.id] ? `<p class="egen">Les mer om ${esc(navn)} – bruk, forskjeller og spørsmål – på <a href="${WWW}${esc(EGNE[p.id])}">fuglesangstech.no</a>.</p>` : '';
   const bilder = p.bilder || [];
   const galleri = bilder.length ? `<div class="gal"><div class="hoved"><img id="gal-img" src="${esc(bilder[0])}" alt="${esc(navn)}" width="560" height="560"></div>${bilder.length > 1 ? `<div class="tn">${bilder.map((b, i) => `<button type="button" data-src="${esc(b)}"${i ? '' : ' aria-current="true"'}><img src="${esc(b)}" alt="" width="72" height="72" loading="lazy"></button>`).join('')}</div>` : ''}</div>` : `<div class="gal tom"><div class="hoved">${l.logo ? `<img class="ph" src="${esc(l.logo)}" alt="${esc(l.navn)}" width="300" height="150">` : PLASS}</div></div>`;
-  const beskr = kutt(`${navn}: ${tekst[0] || p.kat}`, 158);
+  const beskr = kutt(`${navn}: ${tekst[0] || vk(p)}`, 158);
   const ld = [
     // Ingen Product-data: Google krever pris eller omtaler for produktutdrag, og uten dem melder Search Console feil på alle sidene.
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -182,11 +184,11 @@ function produktside(p) {
   ];
   if ((T.faq || []).length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: T.faq.map(f => ({ '@type': 'Question', name: f[0], acceptedAnswer: { '@type': 'Answer', text: f[1] } })) });
   const innhold = `
-<p class="crumb"><a href="${WWW}/">Forside</a> / <a href="${rel}">Produkter</a> / <a href="${esc(levUrl(p))}">${esc(l.navn)}</a> / <a href="${esc(katUrl(p))}">${esc(p.kat)}</a></p>
+<p class="crumb"><a href="${WWW}/">Forside</a> / <a href="${rel}">Produkter</a> / <a href="${esc(levUrl(p))}">${esc(l.navn)}</a> / <a href="${esc(katUrl(p))}">${esc(vk(p))}</a></p>
 <article class="prod">
   ${galleri}
   <div class="info">
-    <p class="eyebrow">${esc(l.navn)} · ${esc(p.kat)}</p>
+    <p class="eyebrow">${esc(l.navn)} · ${esc(vk(p))}</p>
     <h1>${esc(navn)}</h1>
     ${p.code ? `<p class="pno">Produktnr. ${esc(p.code)}</p>` : ''}
     ${ut}
@@ -206,7 +208,7 @@ ${resHtml}
 ${fyllListe(p)}
 <section class="sec"><h2>Om ${esc(l.navn)}</h2><p>${esc(l.sole)} ${l.side ? `<a href="${WWW}${esc(l.side)}">Les mer om ${esc(l.kort || l.navn)} →</a>` : ''}</p></section>
 ${kontakt}
-${flere.length ? `<section class="sec"><h2>Flere produkter i ${esc(p.kat.toLowerCase())}</h2><ul class="flere">${flere.map(x => `<li><a href="${rel}${encodeURIComponent(x.id)}/">${x.bilder && x.bilder[0] ? `<img src="${esc(x.bilder[0])}" alt="" width="64" height="64" loading="lazy">` : (lev(x).logo ? `<img class="phl" src="${esc(lev(x).logo)}" alt="" width="64" height="64" loading="lazy">` : `<span class="ph">${PLASS}</span>`)}<span><b>${esc(merke(x))}</b><small>${esc(kutt(x.short || (x.paras || [])[0] || '', 90))}</small></span></a></li>`).join('')}</ul></section>` : ''}
+${flere.length ? `<section class="sec"><h2>Flere produkter i ${esc(vk(p).toLowerCase())}</h2><ul class="flere">${flere.map(x => `<li><a href="${rel}${encodeURIComponent(x.id)}/">${x.bilder && x.bilder[0] ? `<img src="${esc(x.bilder[0])}" alt="" width="64" height="64" loading="lazy">` : (lev(x).logo ? `<img class="phl" src="${esc(lev(x).logo)}" alt="" width="64" height="64" loading="lazy">` : `<span class="ph">${PLASS}</span>`)}<span><b>${esc(merke(x))}</b><small>${esc(kutt(x.short || (x.paras || [])[0] || '', 90))}</small></span></a></li>`).join('')}</ul></section>` : ''}
 <script>
 (function () {
   var g = document.querySelector('.gal .tn'); if (!g) return;
@@ -220,7 +222,7 @@ ${flere.length ? `<section class="sec"><h2>Flere produkter i ${esc(p.kat.toLower
   // produktnummeret i tittelen når navnet ikke har det (folk søker på nummer, og like navn hos LE skilles)
   const kode = (p.code || '').split(',').map(x => x.trim()).filter(Boolean);
   const tn = kode.length === 1 && kode[0].length <= 8 && !navn.includes(kode[0]) ? navn + ' ' + kode[0] : navn;
-  const tt = (tn + ' – ' + p.kat).length <= 66 ? tn + ' – ' + p.kat : kutt(tn, 66);
+  const tt = (tn + ' – ' + vk(p)).length <= 66 ? tn + ' – ' + vk(p) : kutt(tn, 66);
   return ramme({ tittel: tt + ' | Fuglesangs Tech', ogTittel: navn, beskr, kanon: kanonisk(p), bilde: bilder[0], ld, rel, innhold, ogType: 'product' });
 }
 
@@ -233,9 +235,9 @@ function oversikt() {
 <p class="lead">Smøremidler, vedlikeholdsprodukter, belegg og smøreutstyr fra ${grupper.map(l => esc(l.navn)).join(', ').replace(/, ([^,]*)$/, ' og $1')}, med norske sikkerhetsdatablad. Ta kontakt for pris og leveringstid.</p>
 <div class="cta"><a class="btn" href="${WWW}/produkter">Søk og filtrer i produktkatalogen</a><a class="btn alt" href="${WWW}/produkter#veileder">Hjelp meg å velge</a></div>
 ${grupper.map(l => {
-  const ps = P.filter(p => p.sup === l.key), kats = [...new Set(ps.map(p => p.kat))];
+  const ps = P.filter(p => p.sup === l.key), kats = [...new Set(ps.map(vk))];
   return `<section class="sec ovs" id="${esc(l.key)}"><h2>${esc(l.navn)} <small>${ps.length} produkter</small></h2><p>${esc(l.sole)}</p>` +
-    kats.map(k => `<h3>${esc(k)}</h3><ul class="liste">${ps.filter(p => p.kat === k).map(p => `<li><a href="${encodeURIComponent(p.id)}/">${esc(merke(p))}</a>${p.utgatt ? ' <em>utgår</em>' : ''}</li>`).join('')}</ul>`).join('') + '</section>';
+    kats.map(k => `<h3>${esc(k)}</h3><ul class="liste">${ps.filter(p => vk(p) === k).map(p => `<li><a href="${encodeURIComponent(p.id)}/">${esc(merke(p))}</a>${p.utgatt ? ' <em>utgår</em>' : ''}</li>`).join('')}</ul>`).join('') + '</section>';
 }).join('')}`;
   return ramme({ tittel: 'Produkter – smøremidler, belegg og vedlikehold | Fuglesangs Tech', beskr: `Over ${Math.floor(P.length / 10) * 10} produkter fra Chesterton, LE, UTB, Royal Purple Industrial, BioMax, Vickers Oils og Perma-Tec, med norske datablad.`, kanon: BASE, rel: '', innhold,
     ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Produkter fra Fuglesangs Tech', url: BASE }] });
@@ -263,7 +265,7 @@ skriv('404.html', ramme({ tittel: 'Fant ikke siden | Fuglesangs Tech', beskr: 'S
 skriv('assets/side.css', CSS);
 skriv('assets/ramme.js', RAMME_JS);
 // søkeindeks i samme format som søket på www: [id, navn, leverandør, kategori, bilde, beskrivelse, lenke, egenskaper]
-skriv('assets/sok.json', JSON.stringify(P.map(p => [p.id, p.navn, lev(p).navn, p.kat, (p.bilder || [])[0] || '', kutt(p.short || (p.paras || [])[0] || '', 160), '', (p.eg || []).join('|') + '|' + (p.code || '') + '|' + p.varianter.map(v => v.no + ' ' + (v.grade || '')).join(' ')])));
+skriv('assets/sok.json', JSON.stringify(P.map(p => [p.id, p.navn, lev(p).navn, vk(p), (p.bilder || [])[0] || '', kutt(p.short || (p.paras || [])[0] || '', 160), '', (p.eg || []).join('|') + '|' + (p.code || '') + '|' + p.varianter.map(v => v.no + ' ' + (v.grade || '')).join(' ')])));
 const urls = [BASE].concat(P.filter(p => !EGNE[p.id]).map(sideUrl));
 skriv('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(u => `<url><loc>${esc(u)}</loc><lastmod>${LASTMOD[u] || IDAG}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 skriv('robots.txt', PROD ? `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n` : 'User-agent: *\nDisallow: /\n');
