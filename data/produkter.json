@@ -16464,6 +16464,10 @@
     [
      "Fortykker",
      "Aluminiumkompleks"
+    ],
+    [
+     "Brukstemperatur",
+     "Pumpbar ned til −40 °C"
     ]
    ],
    "packs": [
@@ -17970,6 +17974,10 @@
     [
      "Syntetisk",
      "Ja"
+    ],
+    [
+     "Brukstemperatur",
+     "−40 °C til +232 °C"
     ]
    ],
    "packs": [
@@ -22400,6 +22408,10 @@
     [
      "Bruksområder",
      "Løperuller, løperinger og tetninger på roterovner, kalsinatorer og tørker"
+    ],
+    [
+     "Brukstemperatur",
+     "−40 °C til +600 °C"
     ]
    ],
    "packs": [],
@@ -36330,7 +36342,12 @@
     "Hydraulikkolje basert på medisinsk hvitolje, med god slitasjebeskyttelse og EP-egenskaper. NSF H1-registrert for bruk i og rundt næringsmiddel-, drikke- og farmasiproduksjon.",
     "Finnes i 6 varianter. Se tabellen under for hva som skiller dem."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "ISO VG 15: −30 °C til +140 °C · ISO VG 22 og 32: −25 °C til +140 °C · ISO VG 46: −20 °C til +140 °C · ISO VG 68 og 100: −15 °C til +140 °C"
+    ]
+   ],
    "packs": [
     "20 L"
    ],
@@ -36584,7 +36601,12 @@
     "Syntetisk PAO-olje for hydraulikk- og sirkulasjonssystemer, med svært god oksidasjonsstabilitet, EP-egenskaper og bredt temperaturområde. NSF H1-registrert for tilfeldig kontakt med næringsmidler.",
     "Finnes i 6 varianter. Se tabellen under for hva som skiller dem."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "ISO VG 15–68: −50 °C til +160 °C · ISO VG 100: −35 °C til +160 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)",
@@ -36804,7 +36826,12 @@
    "paras": [
     "Syntetisk PAO-olje (ISO VG 68) for ammoniakk-kompressorer i kjøleanlegg, med høy motstand mot kjemisk nedbrytning og gode lavtemperaturegenskaper. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−40 °C til +170 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)",
@@ -37059,7 +37086,12 @@
     "Girolje basert på medisinsk hvitolje, med gode EP-egenskaper og slitasjebeskyttelse. NSF H1-registrert for girkasser i og rundt næringsmiddelproduksjon.",
     "Finnes i 3 varianter. Se tabellen under for hva som skiller dem."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−5 °C til +160 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Norsk sikkerhetsdatablad",
@@ -37574,7 +37606,12 @@
     "Miljøtilpasset flytende fett med lang korrosjonsbeskyttelse og svært god motstand mot utvasking fra regn og vann. God bæreevne.",
     "Finnes i 2 varianter. Se tabellen under for hva som skiller dem."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "EP0: −25 °C til +140 °C · EP2: −25 °C til +130 °C"
+    ]
+   ],
    "packs": [
     "12 × 400 g",
     "18 kg"
@@ -37709,7 +37746,12 @@
    "paras": [
     "Flerbruksfett (NLGI 2) basert på medisinsk hvitolje, registrert som NSF 3H for direkte kontakt – som slippmiddel, smøremiddel og korrosjonsbeskyttelse."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−15 °C til +130 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Norsk sikkerhetsdatablad",
@@ -37802,7 +37844,12 @@
     "Flerbruksfett med aluminiumkompleks og medisinsk hvitolje. NSF H1-registrert for bruk i og rundt næringsmiddel-, drikke- og farmasiproduksjon.",
     "Finnes i 3 varianter. Se tabellen under for hva som skiller dem."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "NLGI 00: −15 °C til +110 °C · NLGI 1 og 2: −15 °C til +120 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Norsk sikkerhetsdatablad",
@@ -37975,7 +38022,12 @@
    "paras": [
     "Vannfast fett (NLGI 2) for høy belastning, med kalsiumsulfonatkompleks og medisinsk hvitolje. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−20 °C til +140 °C (kortvarig 180 °C)"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)"
@@ -38089,7 +38141,12 @@
    "paras": [
     "Fett (NLGI 2) med aluminiumkompleks og syntetisk PAO-baseolje, for høye temperaturer og høy belastning. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−40 °C til +150 °C (kortvarig 170 °C)"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)",
@@ -38205,7 +38262,12 @@
    "paras": [
     "Fett (NLGI 2) med kalsiumsulfonatkompleks og syntetisk PAO-baseolje, for høy belastning og våte miljøer. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−30 °C til +175 °C (kortvarig 200 °C)"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)",
@@ -38320,7 +38382,12 @@
    "paras": [
     "Syntetisk fett (NLGI 1) med aluminiumkompleks for lave temperaturer og høye turtall. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−50 °C til +60 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)",
@@ -38436,7 +38503,12 @@
    "paras": [
     "Kraftig litiumkompleksfett (NLGI 2) med EP-tilsetninger, basert på mineralolje. For tunge bruksområder som gruvedrift, steinbrudd, sementindustri og annen tungindustri."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−20 °C til +130 °C"
+    ]
+   ],
    "packs": [],
    "eg": [],
    "sds": [
@@ -38649,7 +38721,12 @@
    "paras": [
     "Kjedeolje (ISO VG 100) basert på medisinsk hvitolje, med slitasje- og EP-tilsetninger. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−5 °C til +140 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Norsk sikkerhetsdatablad",
@@ -38770,7 +38847,12 @@
     "Syntetisk kjedeolje med slitasje- og høytrykkstilsetninger. NSF H1-registrert.",
     "Finnes i 2 varianter. Se tabellen under for hva som skiller dem."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−20 °C til +160 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)",
@@ -38911,7 +38993,12 @@
     "Syntetisk esterbasert kjedeolje for høye temperaturer. Selvrensende, med slitasje- og høytrykkstilsetninger. NSF H1-registrert.",
     "Finnes i 2 varianter. Se tabellen under for hva som skiller dem."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−20 °C til +270 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)",
@@ -39047,7 +39134,12 @@
    "paras": [
     "Helsyntetisk kjedeolje for kjeder og transportbånd i svært kalde miljøer, med forsterket korrosjonsbeskyttelse. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "Laget for kjøle- og fryserom (produsenten oppgir ikke temperaturgrenser)"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)",
@@ -39244,7 +39336,12 @@
    "paras": [
     "Vannfortrengende, inntrengende smørespray som virker også på våte flater og beskytter mot korrosjon. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−10 °C til +100 °C"
+    ]
+   ],
    "packs": [
     "Spray"
    ],
@@ -39360,7 +39457,12 @@
    "paras": [
     "Syntetisk esterbasert kjedespray for høye temperaturer. Selvrensende, uten koksavleiringer, med god vannbestandighet. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−20 °C til +240 °C"
+    ]
+   ],
    "packs": [
     "Spray"
    ],
@@ -39477,7 +39579,12 @@
    "paras": [
     "Fettspray på syntetisk baseolje, med god vedheft og vannavstøtning som gir lengre smøreintervaller. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−20 °C til +140 °C"
+    ]
+   ],
    "packs": [
     "Spray"
    ],
@@ -39594,7 +39701,12 @@
    "paras": [
     "Silikonspray for flerbruk, med god vedheft og slitasjebeskyttelse. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−50 °C til +200 °C"
+    ]
+   ],
    "packs": [
     "Spray"
    ],
@@ -40394,7 +40506,12 @@
    "paras": [
     "Halvsyntetisk høytemperaturpasta uten metaller, for montering, mot fastbrenning og for åpne gir. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "Som smøremiddel: −30 °C til +150 °C · mot fastbrenning: −30 °C til +1100 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Norsk sikkerhetsdatablad",
@@ -40515,7 +40632,12 @@
    "paras": [
     "Tyntflytende produkt som løser opp sukkeravleiringer i konfekt- og sukkerindustrien, og etterlater en tynn smørefilm som beskytter utstyret. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−5 °C til +80 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)"
@@ -40743,7 +40865,12 @@
    "paras": [
     "Kompakt, ferdig fylt automatisk smøresystem med Vickerlube FG EP Grease 2. Tømmetiden styres elektronisk med gassgenererende celler og kan stilles i månedssteg. NSF H1-registrert."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−20 °C til +55 °C"
+    ]
+   ],
    "packs": [],
    "eg": [
     "Matvaregodkjent (NSF H1)"
@@ -48985,7 +49112,12 @@
     "BioMax™ Multi-Purpose EP Grease er for utstyr i miljøsensitive områder og der tilfeldig kontakt med næringsmidler kan forekomme, for eksempel i marin drift, industri og næringsmiddelproduksjon.",
     "Fettet er biologisk nedbrytbart og lite giftig. Det gir svært god EP- og slitasjebeskyttelse, god rust- og korrosjonsbeskyttelse og høy motstand mot utvasking. Det er EU Ecolabel-sertifisert, NSF H1-registrert og Halal-godkjent."
    ],
-   "spec": [],
+   "spec": [
+    [
+     "Brukstemperatur",
+     "−40 °C til +177 °C"
+    ]
+   ],
    "packs": [
     "Patron",
     "Spann",
