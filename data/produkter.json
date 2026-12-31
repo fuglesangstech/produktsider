@@ -1,5 +1,5 @@
 {
- "hentet": "2026-12-30",
+ "hentet": "2026-12-31",
  "produkter": [
   {
    "id": "601",
@@ -23310,7 +23310,8 @@
    "packs": [
     "Quart",
     "Kartong 12 quart",
-    "Spann"
+    "Spann",
+    "Fat"
    ],
    "eg": [
     "Norsk sikkerhetsdatablad"
@@ -23349,89 +23350,7 @@
      "packs": [
       "Quart",
       "Kartong 12 quart",
-      "Spann"
-     ]
-    }
-   ],
-   "kontakt": {
-    "navn": "Yngvar Holm",
-    "tittel": "Smøremiddelekspert",
-    "tlf": "+47 481 70 579",
-    "epost": "yho@fuglesangstech.no",
-    "bilde": "8394f198-7896-45bc-ae07-5d637f5d2b87/IMG_3830.JPG",
-    "omr": "Smøremidler"
-   },
-   "ressurser": []
-  },
-  {
-   "id": "le-2421-2",
-   "sup": "le",
-   "supNavn": "Lubrication Engineers",
-   "grp": "Smøremidler",
-   "fg": "Væsker og additiver",
-   "kat": "Drivstofftilsetninger",
-   "fk": "Drivstofftilsetninger",
-   "code": "2421",
-   "navn": "Full Torque™ S Diesel Fuel Improver",
-   "tagline": "",
-   "short": "Dieseltilsetning med cetanforbedrer som gir mer kraft og drift hele året, testet under ekstreme vinterforhold.",
-   "img": "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart.webp",
-   "href": "https://lelubricants.com/product/full-torque-s-diesel-fuel-improver-2421-2421-dr/",
-   "paras": [
-    "Dieseltilsetning med cetanforbedrer som gir mer kraft og drift hele året, testet under ekstreme vinterforhold."
-   ],
-   "spec": [
-    [
-     "Flammepunkt",
-     "63 °C"
-    ],
-    [
-     "Stivnepunkt",
-     "−27 °C"
-    ],
-    [
-     "Bruksområder",
-     "Dieselbiler, lastebiler, anleggsmaskiner, stasjonære motorer og dieseltanker"
-    ]
-   ],
-   "packs": [
-    "Fat"
-   ],
-   "eg": [
-    "Norsk sikkerhetsdatablad"
-   ],
-   "sds": [
-    [
-     "SDS",
-     "NO",
-     "https://datablad.fuglesangstech.no/le/datablad/sds/LE-2421-NO-EGHS.pdf"
-    ]
-   ],
-   "pds": [
-    [
-     "PDS",
-     "EN",
-     "https://datablad.fuglesangstech.no/le/datablad/pds/flyers/2421%20Product%20Info.pdf"
-    ]
-   ],
-   "cert": [],
-   "manual": [],
-   "gradeLabel": "Viskositet",
-   "descLabel": "Merknad",
-   "aliases": [],
-   "bilder": [
-    "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/2421-full-torque-quart-reduced-1.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/le-spann.webp",
-    "https://datablad.fuglesangstech.no/le/bilder/le-fat-olje.webp"
-   ],
-   "varianter": [
-    {
-     "no": "2421",
-     "grade": "",
-     "desc": "",
-     "packs": [
+      "Spann",
       "Fat"
      ]
     }
